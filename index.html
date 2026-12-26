@@ -1,0 +1,3189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English 11 · Global Success — Unit 1: A Long and Healthy Life (Test 01 · Code 1101)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      /* Warm Espresso Brown & Cream Academic Palette */
+      --espresso-bg: #21130D;
+      --cocoa-hero: #352118;
+      --cocoa-bar: #2D1B13;
+      --cocoa-border: #593D2D;
+      --coffee-mid: #6B4632;
+      --coffee-hover: #7D533C;
+
+      --cream-card: #FDF8EF;
+      --cream-panel: #F6EFE4;
+      --cream-soft: #EFE5D5;
+      --tan-border: #E3D3BD;
+      --tan-strong: #D4BFA2;
+
+      --ink: #2C1A12;
+      --ink-muted: #6E5649;
+      --ink-light: #F7EFE4;
+      --ink-light-muted: #CBB8A6;
+
+      --good: #216B46;
+      --good-bg: #E5F4EC;
+      --good-border: #388E61;
+
+      --bad: #9B2335;
+      --bad-bg: #FCE9EC;
+      --bad-border: #C43B52;
+
+      --burgundy-btn: #8C2332;
+      --burgundy-btn-hover: #701A27;
+
+      --gold-ring: #C88A2B;
+      --skipped-dot: #C9B7A2;
+
+      --hl-yellow: #FFF099;
+      --hl-pink: #FFD1DC;
+      --hl-mint: #C9F2D9;
+      --hl-blue: #CBE8FF;
+      --hl-lavender: #E4D4FF;
+
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.28);
+      --shadow-sm: 0 3px 10px rgba(44, 26, 18, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--espresso-bg);
+      color: var(--ink);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      font-size: 15.5px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, select, input, textarea {
+      font: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      border: 1px solid var(--tan-strong);
+      background: var(--cream-card);
+      color: var(--ink);
+      border-radius: var(--radius-sm);
+      padding: 8px 14px;
+      font-weight: 600;
+      font-size: 13.5px;
+      transition: all 0.16s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    button:hover:not(:disabled) {
+      background: var(--cream-soft);
+      border-color: var(--coffee-mid);
+    }
+
+    button:active:not(:disabled) {
+      transform: translateY(1px);
+    }
+
+    button:disabled {
+      opacity: 0.42;
+      cursor: not-allowed;
+    }
+
+    button:focus-visible, select:focus-visible, input:focus-visible, textarea:focus-visible {
+      outline: 2px solid var(--gold-ring);
+      outline-offset: 2px;
+    }
+
+    .btn-coffee {
+      background: var(--coffee-mid);
+      color: var(--ink-light);
+      border-color: var(--cocoa-border);
+    }
+
+    .btn-coffee:hover:not(:disabled) {
+      background: var(--coffee-hover);
+      color: #FFFFFF;
+      border-color: var(--coffee-hover);
+    }
+
+    .btn-burgundy {
+      background: var(--burgundy-btn);
+      color: var(--ink-light);
+      border-color: var(--burgundy-btn-hover);
+    }
+
+    .btn-burgundy:hover:not(:disabled) {
+      background: var(--burgundy-btn-hover);
+      color: #FFFFFF;
+      border-color: var(--burgundy-btn-hover);
+    }
+
+    .btn-dark {
+      background: var(--cocoa-hero);
+      color: var(--ink-light);
+      border-color: var(--cocoa-border);
+    }
+
+    .btn-dark:hover:not(:disabled) {
+      background: #462D21;
+      color: #FFFFFF;
+      border-color: #7A5844;
+    }
+
+    .app {
+      max-width: 1460px;
+      margin: 0 auto;
+      padding: 16px 20px 26px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    /* Top Hero Header (English Only) */
+    .hero {
+      background: var(--cocoa-hero);
+      border: 1px solid var(--cocoa-border);
+      border-radius: var(--radius-lg);
+      padding: 16px 22px;
+      color: var(--ink-light);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow-card);
+    }
+
+    .hero-left {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      width: fit-content;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: #E9CFAF;
+      background: rgba(255, 248, 239, 0.08);
+      border: 1px solid rgba(233, 207, 175, 0.24);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .hero-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(19px, 2vw, 25px);
+      font-weight: 700;
+      color: #FFFDF9;
+      margin: 2px 0 0;
+      letter-spacing: 0.2px;
+    }
+
+    .hero-meta {
+      font-size: 13px;
+      color: var(--ink-light-muted);
+      font-weight: 500;
+    }
+
+    .hero-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .timer-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(0, 0, 0, 0.32);
+      border: 1px solid var(--cocoa-border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-variant-numeric: tabular-nums;
+      font-weight: 700;
+      font-size: 14px;
+      color: #FFFDF9;
+    }
+
+    .timer-pill.warning {
+      background: #7A1826;
+      border-color: #E58A96;
+    }
+
+    .timer-pill button {
+      padding: 2px 7px;
+      font-size: 11.5px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.14);
+      color: #FFFDF9;
+      border: none;
+    }
+
+    .timer-pill button:hover:not(:disabled) {
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    /* Mode & Student Action Bar */
+    .control-bar {
+      background: var(--cocoa-bar);
+      border: 1px solid var(--cocoa-border);
+      border-radius: var(--radius-md);
+      padding: 10px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      color: var(--ink-light);
+    }
+
+    .control-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .mode-switch {
+      display: inline-flex;
+      background: rgba(0, 0, 0, 0.28);
+      border: 1px solid var(--cocoa-border);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 3px;
+    }
+
+    .mode-switch button {
+      border: none;
+      background: transparent;
+      color: var(--ink-light-muted);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .mode-switch button.active {
+      background: var(--cream-card);
+      color: var(--ink);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+    }
+
+    .field {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+    }
+
+    .field label {
+      color: var(--ink-light-muted);
+      font-weight: 600;
+    }
+
+    .field input {
+      background: var(--cream-card);
+      color: var(--ink);
+      border: 1px solid var(--tan-strong);
+      border-radius: var(--radius-sm);
+      padding: 6px 10px;
+      font-size: 13.5px;
+    }
+
+    #studentName { width: 170px; }
+    #studentClass { width: 84px; }
+
+    /* Question Status Navigator Bar (1–40) */
+    .status-card {
+      background: var(--cream-card);
+      border: 1px solid var(--tan-border);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .status-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .section-tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .section-tabs button {
+      font-size: 12.5px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: var(--cream-panel);
+      color: var(--ink-muted);
+      border-color: var(--tan-border);
+    }
+
+    .section-tabs button.active {
+      background: var(--cocoa-hero);
+      color: var(--ink-light);
+      border-color: var(--cocoa-hero);
+    }
+
+    .legend-strip {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .dot.correct { background: var(--good); }
+    .dot.wrong { background: var(--bad); }
+    .dot.answered { background: var(--coffee-mid); }
+    .dot.skipped { background: var(--skipped-dot); }
+
+    .q-pills-grid {
+      display: grid;
+      grid-template-columns: repeat(20, minmax(0, 1fr));
+      gap: 5px;
+    }
+
+    .q-pill {
+      height: 29px;
+      padding: 0;
+      font-size: 12px;
+      font-weight: 700;
+      border-radius: 7px;
+      background: var(--cream-panel);
+      border: 1px solid #D8C7B2;
+      color: var(--ink-muted);
+    }
+
+    .q-pill:hover {
+      border-color: var(--coffee-mid);
+      color: var(--ink);
+    }
+
+    .q-pill.answered {
+      background: var(--coffee-mid);
+      border-color: var(--coffee-mid);
+      color: #FFFDF9;
+    }
+
+    .q-pill.correct {
+      background: var(--good);
+      border-color: var(--good);
+      color: #FFFFFF;
+    }
+
+    .q-pill.wrong {
+      background: var(--bad);
+      border-color: var(--bad);
+      color: #FFFFFF;
+    }
+
+    .q-pill.current {
+      box-shadow: 0 0 0 2px var(--cream-card), 0 0 0 4px var(--gold-ring);
+      z-index: 2;
+    }
+
+    /* Wrong Review Filter Banner */
+    .wrong-banner {
+      background: var(--bad-bg);
+      border: 1.5px solid var(--bad-border);
+      color: var(--bad);
+      border-radius: var(--radius-md);
+      padding: 9px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+
+    /* Main Study Workspace */
+    .workspace {
+      flex: 1;
+      display: grid;
+      gap: 16px;
+      align-items: start;
+      width: 100%;
+    }
+
+    .workspace.split {
+      grid-template-columns: minmax(260px, var(--left-ratio, 1fr)) 14px 48px minmax(260px, var(--right-ratio, 1fr));
+      gap: 8px;
+    }
+
+    .workspace.split #passagePane {
+      grid-column: 1;
+      grid-row: 1;
+    }
+
+    .workspace.split #splitResizer {
+      grid-column: 2;
+      grid-row: 1;
+    }
+
+    .workspace.split .hl-toolbar-wrap {
+      grid-column: 3;
+      grid-row: 1;
+    }
+
+    .workspace.split .question-pane {
+      grid-column: 4;
+      grid-row: 1;
+      min-width: 0;
+    }
+
+    /* Draggable Split-Pane Resizer Handle */
+    .split-resizer {
+      position: relative;
+      align-self: stretch;
+      min-height: 320px;
+      width: 14px;
+      background: #1A0F0A;
+      border: 1px solid #5A3B28;
+      border-radius: 999px;
+      cursor: col-resize;
+      touch-action: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: border-color 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+    }
+
+    .resizer-grip {
+      width: 4px;
+      height: 56px;
+      border-radius: 999px;
+      background: #E8D8C3;
+      transition: background-color 0.16s ease, transform 0.16s ease, height 0.16s ease;
+      pointer-events: none;
+    }
+
+    .split-resizer:hover,
+    .split-resizer.dragging {
+      border-color: #D9A86C;
+      box-shadow: 0 0 0 2px rgba(217, 168, 108, 0.22);
+      background: #24150E;
+    }
+
+    .split-resizer:hover .resizer-grip,
+    .split-resizer.dragging .resizer-grip {
+      background: #D9A86C;
+      height: 68px;
+    }
+
+    .resizer-badge {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, calc(-50% - 48px));
+      background: #1A0F0A;
+      color: #F7EFE4;
+      border: 1px solid #D9A86C;
+      border-radius: 999px;
+      padding: 3px 9px;
+      font-size: 11px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      pointer-events: none;
+      opacity: 0;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+      transition: opacity 0.18s ease;
+      z-index: 30;
+    }
+
+    .resizer-badge.visible {
+      opacity: 1;
+    }
+
+    body.resizing-split {
+      user-select: none !important;
+      -webkit-user-select: none !important;
+      cursor: col-resize !important;
+    }
+
+    body.resizing-split * {
+      cursor: col-resize !important;
+    }
+
+    .workspace.single {
+      grid-template-columns: minmax(0, 1fr) 54px;
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .workspace.single #passagePane,
+    .workspace.single #splitResizer {
+      display: none !important;
+    }
+
+    .workspace.single .question-pane {
+      grid-column: 1;
+      grid-row: 1;
+      width: 100%;
+      min-width: 0;
+    }
+
+    .workspace.single .hl-toolbar-wrap {
+      grid-column: 2;
+      grid-row: 1;
+    }
+
+    .card {
+      background: var(--cream-card);
+      border: 1px solid var(--tan-border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      padding: clamp(18px, 2.2vw, 26px);
+    }
+
+    /* Reading Passage Pane */
+    .passage-pane {
+      background: var(--cream-card);
+      max-height: 64vh;
+      overflow-y: auto;
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(15.5px, 1.12vw, 17px);
+      line-height: 1.72;
+      color: var(--ink);
+    }
+
+    .passage-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--tan-border);
+      font-family: 'Inter', sans-serif;
+    }
+
+    .passage-badge {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--coffee-mid);
+      background: var(--cream-panel);
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--tan-strong);
+    }
+
+    .passage-body p {
+      margin: 0 0 13px;
+      text-align: justify;
+    }
+
+    .passage-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    .passage-body strong {
+      font-weight: 700;
+      color: #1A0E09;
+    }
+
+    .passage-body u {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1.6px;
+      text-decoration-color: var(--coffee-mid);
+    }
+
+    .para-tag {
+      display: inline-block;
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--coffee-mid);
+      background: var(--cream-panel);
+      border: 1px solid var(--tan-strong);
+      border-radius: 6px;
+      padding: 1px 7px;
+      margin-right: 7px;
+      vertical-align: 1px;
+      user-select: none;
+    }
+
+    .active-blank {
+      background: #F4D078;
+      color: #2C1A12 !important;
+      padding: 1px 7px;
+      border-radius: 6px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.9em;
+      font-weight: 700;
+      border: 1px solid #C88A2B;
+    }
+
+    /* User Highlight Spans */
+    .user-hl {
+      border-radius: 3px;
+      padding: 0 2px;
+      cursor: pointer;
+    }
+
+    body.hl-mode .passage-body,
+    body.hl-mode .question-text {
+      cursor: text;
+    }
+
+    body.eraser-mode .user-hl {
+      cursor: not-allowed;
+      outline: 1.5px dashed var(--bad);
+    }
+
+    /* Vertical Highlighter + Vocab Pill Bar */
+    .hl-toolbar-wrap {
+      display: flex;
+      justify-content: center;
+      position: sticky;
+      top: 16px;
+      z-index: 20;
+    }
+
+    .hl-pill {
+      background: var(--cream-card);
+      border: 1.5px solid var(--tan-strong);
+      border-radius: 999px;
+      padding: 10px 7px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .hl-btn {
+      width: 34px;
+      height: 34px;
+      padding: 0;
+      border-radius: 50%;
+      border: 1.5px solid var(--tan-strong);
+      background: var(--cream-panel);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .hl-btn.active {
+      background: var(--coffee-mid);
+      color: #FFFDF9;
+      border-color: var(--cocoa-hero);
+      box-shadow: 0 0 0 3px rgba(107, 70, 50, 0.25);
+    }
+
+    .hl-swatch {
+      width: 24px;
+      height: 24px;
+      padding: 0;
+      border-radius: 50%;
+      border: 2px solid rgba(44, 26, 18, 0.18);
+    }
+
+    .hl-swatch.active {
+      border-color: var(--ink);
+      box-shadow: 0 0 0 2px #FFFDF9, 0 0 0 4px var(--coffee-mid);
+      transform: scale(1.08);
+    }
+
+    .hl-divider {
+      width: 22px;
+      height: 1.5px;
+      background: var(--tan-border);
+    }
+
+    .vocab-pill-btn {
+      width: 36px;
+      height: 36px;
+      padding: 0;
+      border-radius: 50%;
+      background: var(--cream-panel);
+      border: 1.5px solid var(--coffee-mid);
+      color: var(--coffee-mid);
+      position: relative;
+    }
+
+    .vocab-pill-btn:hover {
+      background: var(--coffee-mid);
+      color: #FFFDF9;
+    }
+
+    .vocab-badge {
+      position: absolute;
+      top: -5px;
+      right: -5px;
+      min-width: 18px;
+      height: 18px;
+      padding: 0 4px;
+      border-radius: 999px;
+      background: var(--burgundy-btn);
+      color: #FFFDF9;
+      font-size: 10.5px;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      border: 1.5px solid var(--cream-card);
+    }
+
+    /* Question Pane */
+    .question-pane {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .q-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .q-num-badge {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink-light);
+      background: var(--coffee-mid);
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .q-section-label {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    .question-text {
+      font-size: clamp(16px, 1.25vw, 19px);
+      font-weight: 600;
+      line-height: 1.55;
+      color: var(--ink);
+      margin: 0;
+    }
+
+    .arrangement-box {
+      background: var(--cream-panel);
+      border: 1px solid var(--tan-border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      font-family: 'Lora', Georgia, serif;
+      font-size: 15.5px;
+      line-height: 1.65;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .arrangement-item {
+      display: flex;
+      gap: 10px;
+      align-items: baseline;
+      word-break: normal;
+      overflow-wrap: break-word;
+      line-height: 1.6;
+    }
+
+    .arrangement-item b {
+      color: var(--coffee-mid);
+      font-family: 'Inter', sans-serif;
+      flex-shrink: 0;
+    }
+
+    .arrangement-item strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    /* Options */
+    .options-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .workspace.split .options-grid,
+    .options-grid.single-col {
+      grid-template-columns: 1fr;
+    }
+
+    .opt-btn {
+      width: 100%;
+      justify-content: flex-start;
+      text-align: left;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      border: 1.5px solid var(--tan-border);
+      background: var(--cream-panel);
+      color: var(--ink);
+      font-weight: 500;
+      font-size: 15px;
+      line-height: 1.45;
+      gap: 12px;
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      background: var(--cream-soft);
+      border-color: var(--coffee-mid);
+    }
+
+    .opt-letter {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      background: var(--cream-card);
+      border: 1px solid var(--tan-strong);
+      color: var(--coffee-mid);
+      font-weight: 700;
+      font-size: 13.5px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .opt-btn.selected {
+      background: #EFE2D2;
+      border-color: var(--coffee-mid);
+    }
+
+    .opt-btn.selected .opt-letter {
+      background: var(--coffee-mid);
+      color: #FFFDF9;
+      border-color: var(--coffee-mid);
+    }
+
+    .opt-btn.correct {
+      background: var(--good-bg) !important;
+      border-color: var(--good-border) !important;
+      color: var(--good) !important;
+    }
+
+    .opt-btn.correct .opt-letter {
+      background: var(--good) !important;
+      color: #FFFFFF !important;
+      border-color: var(--good) !important;
+    }
+
+    .opt-btn.wrong {
+      background: var(--bad-bg) !important;
+      border-color: var(--bad-border) !important;
+      color: var(--bad) !important;
+    }
+
+    .opt-btn.wrong .opt-letter {
+      background: var(--bad) !important;
+      color: #FFFFFF !important;
+      border-color: var(--bad) !important;
+    }
+
+    /* Explanation Box */
+    .explanation-box {
+      background: var(--cream-panel);
+      border: 1.5px solid var(--tan-strong);
+      border-left: 4px solid var(--coffee-mid);
+      border-radius: var(--radius-md);
+      padding: 13px 16px;
+      font-size: 14.5px;
+      line-height: 1.55;
+    }
+
+    .exp-title {
+      font-weight: 700;
+      color: var(--good);
+      margin-bottom: 5px;
+    }
+
+    .explanation-box p {
+      margin: 0;
+    }
+
+    /* Bottom Navigation */
+    .bottom-nav {
+      background: var(--cocoa-bar);
+      border: 1px solid var(--cocoa-border);
+      border-radius: var(--radius-md);
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .nav-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    /* Results Dashboard (2-Column, matching screenshot) */
+    .results-dashboard {
+      display: grid;
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+      gap: 16px;
+      align-items: start;
+    }
+
+    .res-title-box {
+      border: 1.5px solid var(--tan-strong);
+      border-radius: var(--radius-sm);
+      padding: 8px 14px;
+      font-family: 'Lora', Georgia, serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--coffee-mid);
+      margin-bottom: 12px;
+      background: var(--cream-panel);
+    }
+
+    .res-meta {
+      font-size: 14px;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+
+    .res-meta strong {
+      color: var(--ink);
+    }
+
+    .donut-row {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      margin: 18px 0 22px;
+      flex-wrap: wrap;
+    }
+
+    .donut-wrap {
+      position: relative;
+      width: 136px;
+      height: 136px;
+      flex-shrink: 0;
+    }
+
+    .donut-center {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .donut-score {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.1;
+    }
+
+    .donut-sub {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .stat-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 14.5px;
+      font-weight: 600;
+    }
+
+    .stat-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .res-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .breakdown-heading {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--coffee-mid);
+      margin: 0 0 12px;
+    }
+
+    .breakdown-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    .breakdown-table th {
+      text-align: left;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--ink-muted);
+      background: var(--cream-panel);
+      padding: 9px 10px;
+      border-bottom: 1.5px solid var(--tan-strong);
+    }
+
+    .breakdown-table td {
+      padding: 10px 10px;
+      border-bottom: 1px solid var(--tan-border);
+    }
+
+    .breakdown-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .breakdown-table .num {
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+      font-weight: 600;
+    }
+
+    .footer-note {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--ink-light-muted);
+      padding-top: 6px;
+      border-top: 1px solid rgba(89, 61, 45, 0.55);
+      margin-top: 4px;
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 8, 5, 0.65);
+      backdrop-filter: blur(2px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+    }
+
+    .modal-card {
+      background: var(--cream-card);
+      border: 1.5px solid var(--tan-strong);
+      border-radius: var(--radius-lg);
+      max-width: 560px;
+      width: 100%;
+      max-height: 86vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 24px 55px rgba(0, 0, 0, 0.45);
+      overflow: hidden;
+    }
+
+    .modal-card.wide {
+      max-width: 720px;
+    }
+
+    .modal-header {
+      background: var(--cocoa-hero);
+      color: var(--ink-light);
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .modal-header h3 {
+      margin: 0;
+      font-family: 'Lora', Georgia, serif;
+      font-size: 18px;
+    }
+
+    .modal-close {
+      background: rgba(255, 255, 255, 0.14);
+      color: #FFFDF9;
+      border: none;
+      width: 30px;
+      height: 30px;
+      padding: 0;
+      border-radius: 8px;
+    }
+
+    .modal-body {
+      padding: 16px 18px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .modal-footer {
+      padding: 12px 18px;
+      border-top: 1px solid var(--tan-border);
+      background: var(--cream-panel);
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .vocab-item {
+      background: var(--cream-panel);
+      border: 1px solid var(--tan-border);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .vocab-item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .vocab-word {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--coffee-mid);
+    }
+
+    .vocab-meta {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      background: var(--cream-card);
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--tan-border);
+    }
+
+    .vocab-context {
+      font-size: 13px;
+      color: var(--ink-muted);
+      font-style: italic;
+    }
+
+    .vocab-note-input {
+      width: 100%;
+      padding: 7px 10px;
+      border: 1px solid var(--tan-strong);
+      border-radius: var(--radius-sm);
+      background: #FFFFFF;
+      font-size: 13.5px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--cocoa-hero);
+      color: #FFFDF9;
+      border: 1px solid var(--gold-ring);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.22s ease;
+      z-index: 200;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .hidden, [hidden] {
+      display: none !important;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .q-pills-grid {
+        grid-template-columns: repeat(10, minmax(0, 1fr));
+      }
+      .results-dashboard {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 860px) {
+      .workspace,
+      .workspace.split,
+      .workspace.single {
+        grid-template-columns: 1fr;
+        max-width: 100%;
+      }
+      .split-resizer {
+        display: none !important;
+      }
+      .workspace.split #passagePane,
+      .workspace.split .hl-toolbar-wrap,
+      .workspace.split .question-pane,
+      .workspace.single .hl-toolbar-wrap,
+      .workspace.single .question-pane {
+        grid-column: auto;
+        grid-row: auto;
+      }
+      .hl-toolbar-wrap {
+        position: static;
+        order: -1;
+      }
+      .hl-pill {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 7px 12px;
+        width: fit-content;
+        margin: 0 auto;
+      }
+      .hl-divider {
+        width: 1.5px;
+        height: 22px;
+      }
+      .passage-pane {
+        max-height: 44vh;
+      }
+      .options-grid {
+        grid-template-columns: 1fr;
+      }
+      .q-pills-grid {
+        grid-template-columns: repeat(8, minmax(0, 1fr));
+      }
+    }
+
+    /* Print / PDF Styles */
+    #printArea {
+      display: none;
+    }
+
+    @page {
+      size: A4;
+      margin: 14mm;
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF !important;
+        color: #1F1F1F !important;
+        font-family: 'Times New Roman', Georgia, serif !important;
+        font-size: 10.5pt !important;
+      }
+      .app, .modal-backdrop, .toast {
+        display: none !important;
+      }
+      #printArea {
+        display: block !important;
+      }
+      .pt-header {
+        border-bottom: 2pt solid #593D2D;
+        padding-bottom: 8pt;
+        margin-bottom: 10pt;
+      }
+      .pt-title {
+        font-size: 15.5pt;
+        font-weight: bold;
+        color: #352118;
+        margin: 0 0 4pt;
+      }
+      .pt-sub {
+        font-size: 10pt;
+        margin: 2pt 0;
+        color: #444;
+      }
+      .pt-summary {
+        border: 1.5pt solid #593D2D;
+        background: #FAF5EE;
+        padding: 8pt 10pt;
+        margin: 8pt 0 12pt;
+        break-inside: avoid;
+      }
+      .pt-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 8pt 0 12pt;
+        font-size: 9.5pt;
+        break-inside: avoid;
+      }
+      .pt-table th, .pt-table td {
+        border: 0.75pt solid #CBB8A6;
+        padding: 4pt 6pt;
+        text-align: left;
+      }
+      .pt-table th {
+        background: #F4ECE1;
+      }
+      .pt-key-grid {
+        display: grid;
+        grid-template-columns: repeat(8, 1fr);
+        gap: 4pt;
+        border: 1pt solid #CBB8A6;
+        padding: 8pt;
+        margin-bottom: 12pt;
+        font-size: 9.5pt;
+        break-inside: avoid;
+      }
+      .pt-section {
+        background: #F4ECE1;
+        color: #352118;
+        font-size: 11.5pt;
+        font-weight: bold;
+        padding: 5pt 8pt;
+        margin: 12pt 0 6pt;
+        border-left: 3pt solid #6B4632;
+        break-after: avoid;
+      }
+      .pt-passage {
+        background: #FDF8EF;
+        border: 1pt solid #DFD0BC;
+        padding: 8pt 10pt;
+        margin: 6pt 0 8pt;
+        line-height: 1.4;
+        break-inside: avoid;
+      }
+      .pt-passage p {
+        margin: 0 0 5pt;
+      }
+      .pt-q {
+        padding: 6pt 0;
+        border-bottom: 0.75pt solid #E3D3BD;
+        break-inside: avoid;
+      }
+      .pt-q-head {
+        display: flex;
+        justify-content: space-between;
+        gap: 8pt;
+        font-weight: bold;
+        margin-bottom: 4pt;
+      }
+      .pt-opts {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3pt 10pt;
+        margin: 4pt 0;
+      }
+      .pt-opts.long {
+        grid-template-columns: 1fr;
+      }
+      .pt-opt {
+        padding: 2pt 5pt;
+        border-radius: 3pt;
+      }
+      .pt-opt.right {
+        background: #E5F4EC;
+        color: #216B46;
+        font-weight: bold;
+      }
+      .pt-opt.wrong {
+        background: #FCE9EC;
+        color: #9B2335;
+        font-weight: bold;
+      }
+      .pt-exp {
+        margin-top: 4pt;
+        padding: 4pt 7pt;
+        background: #FBF6EE;
+        border-left: 2pt solid #6B4632;
+        font-size: 9.5pt;
+      }
+      * {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <!-- Top Hero Banner (English Only) -->
+    <header class="hero">
+      <div class="hero-left">
+        <span class="hero-badge">ENGLISH 11 · GLOBAL SUCCESS</span>
+        <h1 class="hero-title">UNIT 1: A LONG AND HEALTHY LIFE — TEST 01</h1>
+        <div class="hero-meta">Code 1101 · 40 Questions · Multiple Choice · Suggested total: 45 min</div>
+      </div>
+
+      <div class="hero-right">
+        <div id="timerBox" class="timer-pill" title="Countdown timer (45 minutes)">
+          <span>⏱</span>
+          <span id="timerDisplay">45:00</span>
+          <button id="timerToggle" type="button" title="Pause / Resume">⏸</button>
+        </div>
+        <button id="soundBtn" class="btn-dark" type="button">🔊 Sound ON</button>
+        <button id="teacherPdfBtn" class="btn-dark" type="button" hidden>📄 Teacher Key PDF</button>
+        <button id="fullBtn" class="btn-dark" type="button">⛶ Full Screen</button>
+      </div>
+    </header>
+
+    <!-- Mode & Student Action Bar -->
+    <section class="control-bar">
+      <div class="control-group">
+        <div class="mode-switch" role="tablist" aria-label="Test Mode">
+          <button id="modeStudentBtn" class="active" type="button">Student Test</button>
+          <button id="modeTeacherBtn" type="button">Teacher Mode</button>
+        </div>
+
+        <div id="studentInputs" class="control-group">
+          <div class="field">
+            <label for="studentName">Full name</label>
+            <input id="studentName" type="text" placeholder="Enter full name" maxlength="100" />
+          </div>
+          <div class="field">
+            <label for="studentClass">Class</label>
+            <input id="studentClass" type="text" placeholder="11A1" maxlength="20" />
+          </div>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <button id="submitBtn" class="btn-coffee" type="button">✓ Submit Test</button>
+        <button id="resultsSummaryBtn" class="btn-coffee hidden" type="button">📊 Results Summary</button>
+        <button id="exportSubPdfBtn" class="btn-dark hidden" type="button">📄 Export PDF</button>
+        <button id="reviewWrongBtn" class="btn-burgundy hidden" type="button">Review Wrong (0)</button>
+        <button id="resetAllBtn" class="btn-burgundy" type="button">Reset All</button>
+      </div>
+    </section>
+
+    <!-- Always-Visible Question Status Bar (1–40) -->
+    <section id="statusCard" class="status-card">
+      <div class="status-top">
+        <nav id="sectionTabs" class="section-tabs" aria-label="Sections"></nav>
+        <div id="legendStrip" class="legend-strip"></div>
+      </div>
+      <div id="qPillsGrid" class="q-pills-grid" aria-label="Question navigator 1 to 40"></div>
+    </section>
+
+    <!-- Active Wrong-Only Review Filter Banner -->
+    <div id="wrongBanner" class="wrong-banner hidden">
+      <span id="wrongBannerText">Reviewing Wrong Questions (1 / 1)</span>
+      <button id="exitWrongBtn" class="btn-burgundy" type="button" style="padding:5px 12px; font-size:12.5px;">Exit Review</button>
+    </div>
+
+    <!-- Student Submission Results Dashboard (2-Column) -->
+    <section id="resultsDashboard" class="results-dashboard hidden">
+      <!-- Left Results Card -->
+      <div class="card">
+        <div class="res-title-box">Results · Unit 1 Test 01</div>
+        <div class="res-meta">Time spent: <strong id="resTimeSpent">00:00</strong> / 45:00</div>
+        <div class="res-meta">Total score: <strong id="resScoreLine">0/40 correct · 0.00 / 10.00</strong></div>
+
+        <div class="donut-row">
+          <div class="donut-wrap">
+            <svg width="136" height="136" viewBox="0 0 136 136">
+              <circle cx="68" cy="68" r="54" fill="none" stroke="#E5D7C6" stroke-width="14"></circle>
+              <circle id="donutProgress" cx="68" cy="68" r="54" fill="none" stroke="#216B46" stroke-width="14" stroke-linecap="round" stroke-dasharray="339.29" stroke-dashoffset="339.29" transform="rotate(-90 68 68)"></circle>
+            </svg>
+            <div class="donut-center">
+              <div id="donutScore" class="donut-score">0/40</div>
+              <div id="donutScale" class="donut-sub">0.00 / 10</div>
+            </div>
+          </div>
+
+          <div class="stat-list">
+            <div class="stat-item"><span class="dot correct"></span> Correct: <strong id="statCorrect">0</strong></div>
+            <div class="stat-item"><span class="dot wrong"></span> Incorrect: <strong id="statWrong">0</strong></div>
+            <div class="stat-item"><span class="dot skipped"></span> Skipped: <strong id="statSkipped">0</strong></div>
+          </div>
+        </div>
+
+        <div class="res-actions">
+          <button id="dashReviewWrongBtn" class="btn-burgundy" type="button">Review Wrong (0)</button>
+          <button id="dashReviewAllBtn" class="btn-coffee" type="button">Review All Explanations</button>
+          <button id="dashExportPdfBtn" type="button">📄 Export Submission PDF</button>
+          <button id="dashResetBtn" class="btn-burgundy" type="button">Reset All</button>
+        </div>
+      </div>
+
+      <!-- Right Breakdown Card -->
+      <div class="card">
+        <h2 class="breakdown-heading">Breakdown by Section</h2>
+        <table class="breakdown-table">
+          <thead>
+            <tr>
+              <th>Section</th>
+              <th class="num">Qs</th>
+              <th class="num">Correct</th>
+              <th class="num">Wrong</th>
+              <th class="num">Skipped</th>
+              <th class="num">Accuracy</th>
+            </tr>
+          </thead>
+          <tbody id="breakdownBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Main Study Workspace (1 Question Per Page) -->
+    <main id="workspace" class="workspace split">
+      <!-- Left: Reading Passage -->
+      <aside id="passagePane" class="card passage-pane">
+        <div class="passage-header">
+          <span id="passageBadge" class="passage-badge">Passage</span>
+          <span style="font-size: 12px; color: var(--ink-muted);">Select text to highlight or save to Vocab</span>
+        </div>
+        <div id="passageBody" class="passage-body"></div>
+      </aside>
+
+      <!-- Draggable Split-Pane Resizer Handle -->
+      <div id="splitResizer" class="split-resizer" role="separator" aria-orientation="vertical" aria-label="Resize passage and question panes" title="Drag left or right to resize panes · Double-click to reset 50/50">
+        <span class="resizer-grip"></span>
+        <span id="resizerBadge" class="resizer-badge" aria-hidden="true">50% · 50%</span>
+      </div>
+
+      <!-- Center: Slim Vertical Highlighter + Integrated Vocab Pill Bar -->
+      <div class="hl-toolbar-wrap" aria-label="Highlighter and Vocabulary Toolbar">
+        <div class="hl-pill">
+          <button id="hlToggleBtn" class="hl-btn" type="button" title="Toggle Highlighter ON/OFF (H)">H</button>
+          <button class="hl-swatch active" type="button" data-color="#FFF099" style="background:#FFF099;" title="Yellow"></button>
+          <button class="hl-swatch" type="button" data-color="#FFD1DC" style="background:#FFD1DC;" title="Pink"></button>
+          <button class="hl-swatch" type="button" data-color="#C9F2D9" style="background:#C9F2D9;" title="Mint"></button>
+          <button class="hl-swatch" type="button" data-color="#CBE8FF" style="background:#CBE8FF;" title="Sky Blue"></button>
+          <button class="hl-swatch" type="button" data-color="#E4D4FF" style="background:#E4D4FF;" title="Lavender"></button>
+          <button id="eraserBtn" class="hl-btn" type="button" title="Eraser (Click highlight to remove; double-click to clear passage)">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 21-4.3-4.3c-1-1-1-2.5 0-3.4l9.6-9.6c1-1 2.5-1 3.4 0l5.6 5.6c1 1 1 2.5 0 3.4L13 21"/><path d="M22 21H7"/><path d="m5 11 9 9"/></svg>
+          </button>
+          <div class="hl-divider"></div>
+          <button id="vocabPillBtn" class="vocab-pill-btn" type="button" title="Save selected text to Vocab or open Vocab Notebook (V)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/><line x1="12" y1="7" x2="12" y2="13"/><line x1="9" y1="10" x2="15" y2="10"/></svg>
+            <span id="vocabCountBadge" class="vocab-badge">0</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Right: Question & Options -->
+      <section class="card question-pane">
+        <div class="q-header">
+          <span id="qNumBadge" class="q-num-badge">Question 1</span>
+          <span id="qSectionLabel" class="q-section-label">Advertisement</span>
+        </div>
+
+        <h2 id="questionText" class="question-text"></h2>
+        <div id="arrangementBox" class="arrangement-box hidden"></div>
+        <div id="optionsGrid" class="options-grid"></div>
+
+        <div id="explanationBox" class="explanation-box hidden" aria-live="polite">
+          <div id="expTitle" class="exp-title"></div>
+          <p id="expBody"></p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <div id="bottomNav" class="bottom-nav">
+      <div class="nav-group">
+        <button id="prevBtn" class="btn-dark" type="button">← Previous</button>
+        <button id="revealBtn" class="btn-coffee" type="button" hidden>💡 Show Answer (Space)</button>
+        <button id="nextBtn" class="btn-coffee" type="button">Next →</button>
+      </div>
+      <div class="nav-group">
+        <button id="openVocabBtn" class="btn-dark" type="button">📘 Vocab Notebook (V)</button>
+      </div>
+    </div>
+
+    <footer class="footer-note">
+      ABHI-UYEN · English 11 Global Success · Unit 1 · Practice makes perfect · ← → Navigate · A–D Answer
+    </footer>
+  </div>
+
+  <!-- Custom Confirm / Alert Modal -->
+  <div id="dialogModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="dialogTitle">Notice</h3>
+        <button id="dialogClose" class="modal-close" type="button">✕</button>
+      </div>
+      <div id="dialogBody" class="modal-body"></div>
+      <div id="dialogFooter" class="modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- Vocab Notebook Modal -->
+  <div id="vocabModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card wide">
+      <div class="modal-header">
+        <h3>📘 Vocab Notebook (Unit 1 · Code 1101)</h3>
+        <button id="vocabCloseBtn" class="modal-close" type="button">✕</button>
+      </div>
+      <div class="modal-body">
+        <div style="display:flex; flex-direction:column; gap:8px; background:var(--cream-panel); padding:12px; border-radius:10px; border:1px solid var(--tan-border);">
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <input id="vocabWordInput" type="text" placeholder="English word or phrase..." style="flex:1; min-width:160px; padding:8px 10px; border:1px solid var(--tan-strong); border-radius:8px; background:#fff;" />
+            <input id="vocabMeaningInput" type="text" placeholder="Meaning / Vietnamese note / example..." style="flex:1.2; min-width:180px; padding:8px 10px; border:1px solid var(--tan-strong); border-radius:8px; background:#fff;" />
+            <button id="saveVocabEntryBtn" class="btn-coffee" type="button">+ Save</button>
+          </div>
+        </div>
+        <div id="vocabListContainer" style="display:flex; flex-direction:column; gap:10px;"></div>
+      </div>
+      <div class="modal-footer">
+        <button id="copyVocabBtn" type="button">📋 Copy All</button>
+        <button id="exportVocabTxtBtn" type="button">⬇ Export TXT</button>
+        <button id="exportVocabCsvBtn" type="button">⬇ Export CSV</button>
+        <button id="clearVocabBtn" class="btn-burgundy" type="button">Clear All</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Printable A4 Report Area -->
+  <article id="printArea"></article>
+
+  <script>
+    // =========================================================================
+    // 1. EXAM DATA: PASSAGES & ALL 40 QUESTIONS
+    // =========================================================================
+    const PASSAGES = {
+      p1: {
+        title: "Advertisement (Questions 1–6)",
+        html: `
+          <p style="text-align:center;"><strong>VITALITY FIT WEEKEND: MOVE WELL, LIVE LONG</strong></p>
+          <p>• <strong>Smarter Workouts:</strong> Since last summer, Vitality Fit Weekend <span data-blank="1"><strong>(1)</strong> _____</span> hundreds of teens to break bad habits and discover an active routine. At the main hall, try our <span data-blank="2"><strong>(2)</strong> _____</span> where trainers guide star jumps, squats, and core drills.</p>
+          <p>• <strong>Fuel, Not Junk:</strong> Visit our nutrition corner to inspect real food labels and sample fresh fruit bowls. Every workshop is designed to help you <span data-blank="3"><strong>(3)</strong> _____</span> a balanced diet while cutting down on sugar and unhealthy fat.</p>
+          <p>• <strong>Start Today:</strong> Last weekend, over 200 students <span data-blank="4"><strong>(4)</strong> _____</span> our fitness fair and joined the 30-day challenge as a practical solution <span data-blank="5"><strong>(5)</strong> _____</span> stress and low endurance. Join us this Saturday and see how regular exercise can make your daily life truly <span data-blank="6"><strong>(6)</strong> _____</span>.</p>
+        `
+      },
+      p2: {
+        title: "Leaflet (Questions 7–12)",
+        html: `
+          <p><strong>Hidden Risks: Fast Food and Inactive Lifestyles</strong></p>
+          <p><strong>What is the problem?</strong></p>
+          <p>• Many teenagers have eaten more processed snacks over the past few years.</p>
+          <p>• Three main habits are discussed in our school health survey: one habit is skipping breakfast; <span data-blank="7"><strong>(7)</strong> _____</span> are staying up late and sitting for hours without moving.</p>
+          <p>• Young bodies need key nutrients to grow, yet fast food cannot <span data-blank="8"><strong>(8)</strong> _____</span> the vitamins and minerals required for strong bones and muscles.</p>
+          <p><strong>What are the results?</strong></p>
+          <p>• Doctors warn that teens need <span data-blank="9"><strong>(9)</strong> _____</span> more sugary drinks or late-night screen time.</p>
+          <p>• <span data-blank="10"><strong>(10)</strong> _____</span> the lack of regular exercise, many students suffer from low fitness and poor concentration.</p>
+          <p>• Since treating chronic illness is costly, preventing heart disease has become a serious <span data-blank="11"><strong>(11)</strong> _____</span>.</p>
+          <p><strong>Join our school health talk</strong></p>
+          <p>• Learn how to read food labels, build muscle strength, and protect your immune system.</p>
+          <p>• Help make our school a happier, fitter, and more <span data-blank="12"><strong>(12)</strong> _____</span> community for everyone.</p>
+        `
+      },
+      p3: {
+        title: "Cloze Passage (Questions 18–22)",
+        html: `
+          <p>In the past, Hoang was quite inactive and often felt tired at school. He loved burgers and chips, rarely ate vegetables, and <span data-blank="18"><strong>(18)</strong> _____</span>. However, everything changed during his summer holiday two years ago when he stayed with his grandfather in the countryside. His grandfather, who <span data-blank="19"><strong>(19)</strong> _____</span>, still wakes up early every morning to garden and walk in the park.</p>
+          <p>Inspired by his grandfather's energy, Hoang <span data-blank="20"><strong>(20)</strong> _____</span>. He stopped eating fast food, started reading food labels carefully, and joined a local swimming club. <span data-blank="21"><strong>(21)</strong> _____</span>, his fitness and concentration at school have improved noticeably. Yesterday, he <span data-blank="22"><strong>(22)</strong> _____</span> and felt stronger than ever. Hoang now believes that small, consistent habits are the true secret to a long and healthy life.</p>
+        `
+      },
+      p4: {
+        title: "Reading Passage 1 (Questions 23–30)",
+        html: `
+          <p><span class="para-tag">Paragraph 1</span>Life expectancy has risen steadily over the past century thanks to better medical care, cleaner water, and improved nutrition. Yet health researchers now warn that modern lifestyles are creating new obstacles to healthy ageing. In particular, the <strong>boundary</strong> between daytime activity and nighttime rest has grown blurred because of artificial lighting and digital screens. In one survey of high school students, over 70% reported using a smartphone within 15 minutes of bedtime, while nearly two-thirds said they felt tired during the day. The challenge, therefore, is not merely living longer, but protecting the daily habits that keep both body and mind healthy.</p>
+          <p><span class="para-tag">Paragraph 2</span>This matters because sleep does far more than simply relieve physical tiredness. During deep sleep, the brain clears waste products, repairs cells, and strengthens memory. Meanwhile, the immune system produces protective proteins that <strong>bolster</strong> the body's natural defences against viruses and bacteria. People who regularly cut down on sleep are therefore more likely to suffer from frequent infections, high blood pressure, and weight gain.</p>
+          <p><span class="para-tag">Paragraph 3</span>Healthy sleep, however, works best when <strong>it</strong> is supported by consistent evening routines rather than left to weekend catch-up naps. Turning off electronic devices at least 30 minutes before bed prevents blue light from blocking sleep hormones. Keeping bedrooms cool, dark, and quiet also makes falling asleep easier. Families and schools have a role to play as well by encouraging reasonable homework schedules and educating teens about sleep hygiene. <u>Such small adjustments can turn restless nights into a foundation for lifelong vitality.</u></p>
+          <p><span class="para-tag">Paragraph 4</span>The wider lesson is that longevity depends on both medical advances and everyday choices. Doctors can prescribe treatments and vaccines, which play a crucial role in preventing deadly diseases. However, medicine works best when paired with a balanced diet, regular exercise, and adequate rest. As modern life becomes faster, staying healthy will depend less on quick fixes than on building sustainable habits day by day.</p>
+        `
+      },
+      p5: {
+        title: "Reading Passage 2 (Questions 31–40)",
+        html: `
+          <p><span class="para-tag">Paragraph 1</span>Public health agencies around the world are working to expand vaccination programmes while reducing the unnecessary use of antibiotics, as changing disease patterns create new medical challenges. Modern medicine faces a <strong>dual</strong> task: fighting fast-spreading viral outbreaks while ensuring that antibiotics remain effective against bacterial infections. Unlike viruses, which are tiny non-living germs that must enter living cells to multiply, bacteria are living organisms found in soil, water, and the human body. While many bacteria are harmless or even helpful for digestion, others cause serious infectious diseases such as tuberculosis and food poisoning.</p>
+          <p><span class="para-tag">Paragraph 2</span>Health officials have placed increasing emphasis on public education, hygiene standards, and early diagnosis amid rising concerns over drug-resistant bacteria. Hospitals plan to protect antibiotic effectiveness by training doctors carefully, updating treatment guidelines, and making better use of rapid laboratory tests to distinguish bacterial infections from viral <strong>ones</strong>. Vaccine research has also been <strong>expanded</strong>, especially to guard against new flu strains and emerging respiratory viruses. Scientists have developed faster vaccine platforms in recent years, allowing communities to respond more quickly when outbreaks occur.</p>
+          <p><span class="para-tag">Paragraph 3</span>For everyday patients, however, the challenge is often the reverse: knowing when medicine is truly needed and when rest is enough. Surveys show that many people still ask for antibiotics when they have a common cold or the flu, even though antibiotics cannot kill viruses. <u>Health authorities would encourage people to complete prescribed courses properly and avoid self-medicating, aiming to preserve effective treatments rather than restrict access to care.</u></p>
+        `
+      }
+    };
+
+    const SECTIONS = [
+      { key: "Advertisement", label: "Advertisement (1–6)", full: "Advertisement (Q1–6)" },
+      { key: "Leaflet", label: "Leaflet (7–12)", full: "Leaflet (Q7–12)" },
+      { key: "Arrangement", label: "Arrangement (13–17)", full: "Arrangement (Q13–17)" },
+      { key: "Cloze", label: "Cloze (18–22)", full: "Cloze Passage (Q18–22)" },
+      { key: "Reading 1", label: "Reading 1 (23–30)", full: "Reading Passage 1 (Q23–30)" },
+      { key: "Reading 2", label: "Reading 2 (31–40)", full: "Reading Passage 2 (Q31–40)" }
+    ];
+
+    const QUESTIONS = [
+      { id: 1, sec: "Advertisement", pid: "p1", q: "Choose the option that best fits blank <strong>(1)</strong>.", opts: ["helped", "has helped", "helps", "was helping"], ans: 1, exp: "Có dấu hiệu Since last summer (từ mùa hè năm ngoái đến nay) → chia thì Hiện tại hoàn thành." },
+      { id: 2, sec: "Advertisement", pid: "p1", q: "Choose the option that best fits blank <strong>(2)</strong>.", opts: ["fitness outdoor zone", "zone outdoor fitness", "outdoor zone fitness", "outdoor fitness zone"], ans: 3, exp: "Trật tự cụm danh từ chuẩn: tính từ (outdoor) + danh từ bổ nghĩa (fitness) + danh từ chính (zone – khu vực thể dục ngoài trời)." },
+      { id: 3, sec: "Advertisement", pid: "p1", q: "Choose the option that best fits blank <strong>(3)</strong>.", opts: ["do", "take", "make", "maintain"], ans: 3, exp: "Cụm từ cố định maintain a balanced diet (duy trì chế độ ăn uống cân bằng)." },
+      { id: 4, sec: "Advertisement", pid: "p1", q: "Choose the option that best fits blank <strong>(4)</strong>.", opts: ["have attended", "attend", "attended", "are attending"], ans: 2, exp: "Có dấu hiệu thời gian xác định trong quá khứ Last weekend → chia thì Quá khứ đơn." },
+      { id: 5, sec: "Advertisement", pid: "p1", q: "Choose the option that best fits blank <strong>(5)</strong>.", opts: ["to", "against", "for", "with"], ans: 0, exp: "Cấu trúc solution to something (giải pháp cho vấn đề gì)." },
+      { id: 6, sec: "Advertisement", pid: "p1", q: "Choose the option that best fits blank <strong>(6)</strong>.", opts: ["energy", "energise", "energetic", "energetically"], ans: 2, exp: "Cấu trúc make + O + adj → cần tính từ energetic (tràn đầy năng lượng)." },
+
+      { id: 7, sec: "Leaflet", pid: "p2", q: "Choose the option that best fits blank <strong>(7)</strong>.", opts: ["the others", "another", "others", "the other"], ans: 0, exp: "Đã nhắc đến tổng số Three main habits, tách ra one habit → 2 thói quen còn lại xác định số nhiều dùng the others." },
+      { id: 8, sec: "Leaflet", pid: "p2", q: "Choose the option that best fits blank <strong>(8)</strong>.", opts: ["provide", "examine", "infect", "cure"], ans: 0, exp: "Nghĩa động từ phù hợp: đồ ăn nhanh không thể provide (cung cấp) vitamin và khoáng chất." },
+      { id: 9, sec: "Leaflet", pid: "p2", q: "Choose the option that best fits blank <strong>(9)</strong>.", opts: ["any", "many", "no", "much"], ans: 2, exp: "Cấu trúc no more + N (không cần thêm đồ uống có đường hay thời gian xem màn hình đêm khuya nữa)." },
+      { id: 10, sec: "Leaflet", pid: "p2", q: "Choose the option that best fits blank <strong>(10)</strong>.", opts: ["Apart from", "Unlike", "Due to", "Thanks to"], ans: 2, exp: "Due to + N (do/bởi vì thiếu tập thể dục đều đặn) phù hợp với hệ quả tiêu cực phía sau." },
+      { id: 11, sec: "Leaflet", pid: "p2", q: "Choose the option that best fits blank <strong>(11)</strong>.", opts: ["concern", "ingredient", "treadmill", "treatment"], ans: 0, exp: "a serious concern (một mối lo ngại nghiêm trọng)." },
+      { id: 12, sec: "Leaflet", pid: "p2", q: "Choose the option that best fits blank <strong>(12)</strong>.", opts: ["infectious", "active", "deadly", "inactive"], ans: 1, exp: "Song song với happier, fitter cần tính từ tích cực active (năng động)." },
+
+      {
+        id: 13, sec: "Arrangement", pid: null,
+        q: "Mark the letter A, B, C, or D to indicate the correct arrangement of the sentences to make a meaningful conversation:",
+        items: [
+          ["a.", "<strong>Nam:</strong> I want to try it too!"],
+          ["b.", "<strong>Mark:</strong> I started doing morning squats and star jumps, and I feel full of energy!"],
+          ["c.", "<strong>Nam:</strong> Why do you look so fit and healthy these days?"],
+          ["d.", "<strong>Mark:</strong> I've given up fast food and started working out regularly."],
+          ["e.", "<strong>Nam:</strong> That's great! What kind of exercise routine have you followed?"]
+        ],
+        opts: ["a-c-b-e-d", "c-b-d-e-a", "d-a-b-c-e", "c-d-e-b-a"],
+        ans: 3,
+        exp: "Nam khen và hỏi lý do (c) → Mark trả lời (d) → Nam hỏi cụ thể bài tập (e) → Mark kể (b) → Nam muốn thử (a)."
+      },
+      {
+        id: 14, sec: "Arrangement", pid: null,
+        q: "Mark the letter A, B, C, or D to indicate the correct arrangement of the sentences to make a meaningful paragraph:",
+        items: [
+          ["a.", "In one pilot programme, a local school replaced sugary snacks in its canteen with fresh fruit and yoghurt."],
+          ["b.", "Such initiatives can improve teen nutrition, yet they need support from parents so healthy eating continues at home."],
+          ["c.", "As childhood obesity becomes more common, many schools are asking how to encourage better eating habits."],
+          ["d.", "This helped students stay more focused in afternoon classes, though some initially complained about missing chips."],
+          ["e.", "The idea is practical because teens spend most of their day at school, where food choices strongly shape their diet."]
+        ],
+        opts: ["c-a-e-d-b", "c-e-a-d-b", "e-c-a-d-b", "c-e-d-a-b"],
+        ans: 1,
+        exp: "Mở đầu vấn đề béo phì (c) → lý do trường học quan trọng (e) → ví dụ chương trình thí điểm (a) → kết quả (d) → kết luận cần phụ huynh hỗ trợ (b)."
+      },
+      {
+        id: 15, sec: "Arrangement", pid: null,
+        q: "Mark the letter A, B, C, or D to indicate the correct arrangement of the sentences to make a meaningful paragraph:",
+        items: [
+          ["a.", "However, using antibiotics without a doctor's prescription can make bacteria resistant and harder to treat."],
+          ["b.", "For example, antibiotics work only against bacterial infections and cannot cure viral illnesses like the flu."],
+          ["c.", "Antibiotics have been one of the most important medical advances in saving millions of lives."],
+          ["d.", "There are simple ways we can use these medicines responsibly and protect their effectiveness."],
+          ["e.", "In conclusion, understanding how antibiotics work helps keep treatments effective for future generations."],
+          ["f.", "That's why patients should follow medical advice carefully whenever they receive treatment."]
+        ],
+        opts: ["c-d-f-b-a-e", "a-c-f-b-d-e", "c-a-f-d-b-e", "f-a-d-b-c-e"],
+        ans: 2,
+        exp: "Vai trò kháng sinh (c) → mặt trái khi lạm dụng (a) → hệ quả cần theo chỉ dẫn bác sĩ (f) → cách dùng có trách nhiệm (d) → ví dụ cụ thể (b) → kết luận (e)."
+      },
+      {
+        id: 16, sec: "Arrangement", pid: null,
+        q: "Mark the letter A, B, C, or D to indicate the correct arrangement of the sentences to make a meaningful paragraph:",
+        items: [
+          ["a.", "For example, blue light from phones and laptops tricks the brain into thinking it is still daytime."],
+          ["b.", "At first, staying up late to browse social media may seem harmless, but it gradually disrupts the body's natural sleep cycle."],
+          ["c.", "Poor sleep quality, which affects both physical recovery and mental focus, is a growing problem among teenagers."],
+          ["d.", "Making small changes, such as turning off devices 30 minutes before bed, can be challenging at first, but it ultimately leads to deeper rest and better health."],
+          ["e.", "This disruption can cause headaches, low energy, and difficulty concentrating during morning lessons."]
+        ],
+        opts: ["c-a-e-b-d", "c-b-a-e-d", "c-b-e-a-d", "c-e-a-b-d"],
+        ans: 1,
+        exp: "Giới thiệu vấn đề giấc ngủ kém (c) → ban đầu thức khuya có vẻ vô hại (b) → ví dụ ánh sáng xanh (a) → hậu quả sự gián đoạn (e) → giải pháp thay đổi nhỏ (d)."
+      },
+      {
+        id: 17, sec: "Arrangement", pid: null,
+        q: "Mark the letter A, B, C, or D to indicate the correct arrangement of the sentences to make a meaningful conversation:",
+        items: [
+          ["a.", "<strong>Linh:</strong> Mostly muscle soreness; I lifted weights for an hour yesterday without warming up properly."],
+          ["b.", "<strong>Doctor:</strong> You should rest for a couple of days and always start with five minutes of light stretching next time."],
+          ["c.", "<strong>Linh:</strong> That makes sense. I'll follow your advice so I can keep working out safely."],
+          ["d.", "<strong>Linh:</strong> Doctor, my arms and shoulders have hurt since this morning, and I can barely raise them."],
+          ["e.", "<strong>Doctor:</strong> Did you have an injury, or have you recently started a new exercise routine?"]
+        ],
+        opts: ["a-e-d-b-c", "d-b-a-e-c", "c-e-a-b-d", "d-e-a-b-c"],
+        ans: 3,
+        exp: "Linh kể triệu chứng đau tay vai (d) → Bác sĩ hỏi nguyên nhân (e) → Linh giải thích do nâng tạ (a) → Bác sĩ khuyên nghỉ và khởi động (b) → Linh đồng ý (c)."
+      },
+
+      { id: 18, sec: "Cloze", pid: "p3", q: "Choose the option that best fits blank <strong>(18)</strong>.", opts: ["has often stayed up late", "often stayed up late", "often stays up late", "is often staying up late"], ans: 1, exp: "Mở đầu In the past + chuỗi hành động quá khứ (loved, rarely ate, and stayed up late) → Quá khứ đơn." },
+      { id: 19, sec: "Cloze", pid: "p3", q: "Choose the option that best fits blank <strong>(19)</strong>.", opts: ["just celebrated his 85th birthday", "has just celebrated his 85th birthday", "celebrates his 85th birthday just", "had just celebrate his 85th birthday"], ans: 1, exp: "Có trạng từ just (vừa mới) → chia Hiện tại hoàn thành." },
+      { id: 20, sec: "Cloze", pid: "p3", q: "Choose the option that best fits blank <strong>(20)</strong>.", opts: ["changed his lifestyle since that summer", "changes his lifestyle since that summer", "has changed his lifestyle since that summer", "was changing his lifestyle since that summer"], ans: 2, exp: "Có since that summer → chia Hiện tại hoàn thành." },
+      { id: 21, sec: "Cloze", pid: "p3", q: "Choose the option that best fits blank <strong>(21)</strong>.", opts: ["Because he has worked out for two years", "Because he worked out for two years", "Since he has worked out since two years", "When he works out for two years"], ans: 0, exp: "Có for two years (suốt 2 năm qua và vẫn đang tập) → chia Hiện tại hoàn thành." },
+      { id: 22, sec: "Cloze", pid: "p3", q: "Choose the option that best fits blank <strong>(22)</strong>.", opts: ["has swum 1,000 metres at the club", "swims 1,000 metres at the club", "swam 1,000 metres at the club", "was swimming 1,000 metres at the club"], ans: 2, exp: "Có dấu hiệu Yesterday → chia Quá khứ đơn (swim → swam)." },
+
+      {
+        id: 23, sec: "Reading 1", pid: "p4",
+        q: "According to paragraph 1, why is living longer alone not enough for modern societies?",
+        opts: [
+          "Daily lifestyle habits that support physical and mental health also need protection.",
+          "Medical care and clean water are no longer improving life expectancy.",
+          "Most teenagers refuse to use smartphones before going to bed.",
+          "Artificial lighting has completely eliminated nighttime rest for adults."
+        ],
+        ans: 0,
+        exp: 'Đoạn 1 nêu: "The challenge, therefore, is not merely living longer, but protecting the daily habits that keep both body and mind healthy."'
+      },
+      { id: 24, sec: "Reading 1", pid: "p4", q: "The word <strong>boundary</strong> in paragraph 1 is <strong>OPPOSITE</strong> in meaning to ______.", opts: ["overlap", "border", "division", "separation"], ans: 0, exp: "boundary (ranh giới) trái nghĩa với overlap (sự chồng lấn, giao thoa)." },
+      { id: 25, sec: "Reading 1", pid: "p4", q: "The word <strong>bolster</strong> in paragraph 2 is closest in meaning to ______.", opts: ["examine carefully", "weaken gradually", "replace completely", "strengthen effectively"], ans: 3, exp: "bolster (củng cố, tăng cường) đồng nghĩa với strengthen effectively." },
+      { id: 26, sec: "Reading 1", pid: "p4", q: "The word <strong>it</strong> in paragraph 3 refers to ______.", opts: ["blue light", "weekend catch-up", "evening routine", "healthy sleep"], ans: 3, exp: 'Câu gốc: "Healthy sleep, however, works best when it is supported..." → it thay cho healthy sleep.' },
+      {
+        id: 27, sec: "Reading 1", pid: "p4",
+        q: "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+        opts: [
+          "Simple lifestyle changes make medical treatments completely unnecessary for people with sleep problems.",
+          "Making minor evening changes can transform poor sleep into a lasting basis for good health and energy.",
+          "Restless nights are unavoidable unless teenagers stop doing homework in the evening.",
+          "Lifelong vitality is guaranteed even if people continue using electronic devices in bed."
+        ],
+        ans: 1,
+        exp: "Such small adjustments = making minor evening changes; turn restless nights into a foundation for lifelong vitality = transform poor sleep into a lasting basis for good health and energy."
+      },
+      {
+        id: 28, sec: "Reading 1", pid: "p4",
+        q: "Which of the following is <strong>TRUE</strong> according to the passage?",
+        opts: [
+          "Consistently getting too little sleep increases the risk of infections and high blood pressure.",
+          "Catching up on sleep at weekends is just as effective as keeping a regular evening routine.",
+          "Vaccines and medical treatments can fully replace a balanced diet and regular exercise.",
+          "Deep sleep only helps muscles recover and has no effect on memory."
+        ],
+        ans: 0,
+        exp: 'Đoạn 2: "People who regularly cut down on sleep are therefore more likely to suffer from frequent infections, high blood pressure..."'
+      },
+      { id: 29, sec: "Reading 1", pid: "p4", q: "Which paragraph mentions the biological functions that take place in the body during deep sleep?", opts: ["Paragraph 1", "Paragraph 2", "Paragraph 3", "Paragraph 4"], ans: 1, exp: "Đoạn 2 mô tả các chức năng sinh học trong giấc ngủ sâu (não thải độc, sửa chữa tế bào, tăng cường trí nhớ, hệ miễn dịch tạo protein bảo vệ)." },
+      { id: 30, sec: "Reading 1", pid: "p4", q: "Which paragraph refers to the balance between modern medicine and personal daily habits?", opts: ["Paragraph 4", "Paragraph 3", "Paragraph 2", "Paragraph 1"], ans: 0, exp: "Đoạn 4 nhấn mạnh sự kết hợp giữa tiến bộ y học (medical advances) và thói quen hằng ngày (everyday choices)." },
+
+      { id: 31, sec: "Reading 2", pid: "p5", q: "Which of the following is <strong>NOT</strong> mentioned in paragraph 2 as an area of emphasis for health officials?", opts: ["public education", "hygiene standards", "early diagnosis", "fitness training"], ans: 3, exp: "Đoạn 2 chỉ nhắc đến public education, hygiene standards, and early diagnosis." },
+      { id: 32, sec: "Reading 2", pid: "p5", q: "The word <strong>dual</strong> in paragraph 1 is closest in meaning to ______.", opts: ["double", "single", "minor", "temporary"], ans: 0, exp: "dual (kép, hai mặt) đồng nghĩa với double." },
+      { id: 33, sec: "Reading 2", pid: "p5", q: "The word <strong>expanded</strong> in paragraph 2 is <strong>OPPOSITE</strong> in meaning to ______.", opts: ["examined", "extended", "improved", "reduced"], ans: 3, exp: "expanded (mở rộng) trái nghĩa với reduced (thu hẹp, cắt giảm)." },
+      { id: 34, sec: "Reading 2", pid: "p5", q: "The word <strong>ones</strong> in paragraph 2 refers to ______.", opts: ["infections", "guidelines", "doctors", "tests"], ans: 0, exp: '"distinguish bacterial infections from viral ones" → ones thay cho infections.' },
+      {
+        id: 35, sec: "Reading 2", pid: "p5",
+        q: "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+        opts: [
+          "Officials plan to limit patients' access to hospitals so that fewer antibiotics are used each year.",
+          "Officials want patients to take medicines only as directed so that treatments stay effective, not to deny them medical help.",
+          "Officials believe that avoiding all medical care is better than completing a full course of antibiotics.",
+          "Officials intend to ban over-the-counter medicines completely to stop viral outbreaks."
+        ],
+        ans: 1,
+        exp: "Khuyến khích bệnh nhân uống hết liệu trình theo đơn và tránh tự ý dùng thuốc nhằm bảo vệ hiệu quả điều trị, không phải để hạn chế tiếp cận y tế."
+      },
+      {
+        id: 36, sec: "Reading 2", pid: "p5",
+        q: "Which of the following is <strong>TRUE</strong> according to the passage?",
+        opts: [
+          "All bacteria living inside the human body are dangerous and should be eliminated.",
+          "Antibiotics are the primary treatment used to cure the common cold and the flu.",
+          "Faster vaccine platforms now help communities react more rapidly to new outbreaks.",
+          "Viruses are living organisms that can multiply easily outside human or animal cells."
+        ],
+        ans: 2,
+        exp: 'Đoạn 2: "Scientists have developed faster vaccine platforms... allowing communities to respond more quickly when outbreaks occur."'
+      },
+      { id: 37, sec: "Reading 2", pid: "p5", q: "Which paragraph mentions the common mistake patients make when treating colds and the flu?", opts: ["Paragraph 1", "Paragraph 3", "Paragraph 2", "Paragraph 1 and 2"], ans: 1, exp: "Đoạn 3 nhắc đến sai lầm phổ biến: nhiều người vẫn đòi kháng sinh khi bị cảm lạnh hoặc cúm." },
+      {
+        id: 38, sec: "Reading 2", pid: "p5",
+        q: "According to paragraph 2, which of the following is <strong>NOT</strong> a method used by hospitals to protect antibiotic effectiveness?",
+        opts: [
+          "Training doctors carefully",
+          "Updating treatment guidelines",
+          "Replacing all antibiotics with vaccines",
+          "Using rapid laboratory tests to tell bacterial and viral infections apart"
+        ],
+        ans: 2,
+        exp: "Đoạn 2 không hề nói bệnh viện thay thế toàn bộ kháng sinh bằng vắc-xin."
+      },
+      {
+        id: 39, sec: "Reading 2", pid: "p5",
+        q: "Which sentence best summarizes paragraph 2?",
+        opts: [
+          "Hospitals are closing rapid laboratories because vaccines can now cure all bacterial diseases.",
+          "Most new flu strains are caused by drug-resistant bacteria found in soil and water.",
+          "Health officials plan to stop vaccine research in order to focus entirely on hygiene standards.",
+          "Health authorities and scientists are combining better clinical practices with expanded vaccine research to fight both bacterial and viral threats."
+        ],
+        ans: 3,
+        exp: "Tóm tắt đủ 2 ý chính của đoạn 2: cải thiện quy trình lâm sàng (đào tạo bác sĩ, cập nhật phác đồ, xét nghiệm nhanh) và mở rộng nghiên cứu vắc-xin."
+      },
+      {
+        id: 40, sec: "Reading 2", pid: "p5",
+        q: "What can be inferred from the reading passage?",
+        opts: [
+          "People who have a strong immune system never need vaccines or medical examinations.",
+          "Bacterial infections are always more dangerous than viral illnesses like the flu.",
+          "Rapid laboratory tests have already eliminated drug-resistant bacteria worldwide.",
+          "Protecting future medical treatments requires responsible action from both healthcare systems and individual patients."
+        ],
+        ans: 3,
+        exp: "Suy luận hợp lý từ cả bài: bảo vệ hiệu quả điều trị trong tương lai cần sự phối hợp từ cả hệ thống y tế (đoạn 2) lẫn ý thức của từng bệnh nhân (đoạn 3)."
+      }
+    ];
+
+    // =========================================================================
+    // 2. APPLICATION STATE
+    // =========================================================================
+    const LETTERS = ['A', 'B', 'C', 'D'];
+    const TOTAL_SECONDS = 45 * 60; // 45:00
+    const VOCAB_STORAGE_KEY = 'eng11_u1_t1_vocab_espresso_v1';
+    const SPLIT_STORAGE_KEY = 'eng11_u1_t1_split_ratio_v1';
+    let currentIdx = 0;
+    let mode = 'student'; // 'student' | 'teacher'
+    let showDashboard = false;
+    let wrongReviewMode = false;
+    let soundOn = true;
+    let audioCtx = null;
+
+    const modeState = {
+      student: { answers: new Map(), submitted: false, submission: null },
+      teacher: { answers: new Map(), revealed: new Set() }
+    };
+
+    // Timer state (45 minutes = 2700 seconds)
+    let timeLeft = TOTAL_SECONDS;
+    let timerRunning = true;
+    let timerInterval = null;
+
+    // Highlighter state & per-passage persisted HTML
+    let hlMode = false;
+    let eraserMode = false;
+    let hlColor = '#FFF099';
+    const passageHtmlCache = {};
+    Object.keys(PASSAGES).forEach(pid => {
+      passageHtmlCache[pid] = PASSAGES[pid].html;
+    });
+
+    // Vocab state
+    let vocabList = loadVocab();
+    let printIntent = null;
+
+    // =========================================================================
+    // 3. HELPERS & DIALOGS
+    // =========================================================================
+    const $ = id => document.getElementById(id);
+
+    function showToast(msg) {
+      const t = $('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => t.classList.remove('show'), 2400);
+    }
+
+    function openDialog({ title, bodyHtml, buttons }) {
+      $('dialogTitle').textContent = title;
+      $('dialogBody').innerHTML = bodyHtml;
+      const footer = $('dialogFooter');
+      footer.innerHTML = '';
+      buttons.forEach(btn => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = btn.label;
+        if (btn.cls) b.className = btn.cls;
+        b.onclick = () => {
+          closeDialog();
+          if (btn.onClick) btn.onClick();
+        };
+        footer.appendChild(b);
+      });
+      $('dialogModal').classList.remove('hidden');
+    }
+
+    function closeDialog() {
+      $('dialogModal').classList.add('hidden');
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+    }
+
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    }
+
+    function playChime(isCorrect) {
+      if (!soundOn) return;
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return;
+        audioCtx = audioCtx || new AC();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const now = audioCtx.currentTime;
+        const freqs = isCorrect ? [523.25, 659.25, 783.99] : [329.63, 261.63];
+        freqs.forEach((hz, idx) => {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          const start = now + idx * 0.09;
+          osc.type = isCorrect ? 'sine' : 'triangle';
+          osc.frequency.value = hz;
+          gain.gain.setValueAtTime(0, start);
+          gain.gain.linearRampToValueAtTime(0.08, start + 0.015);
+          gain.gain.exponentialRampToValueAtTime(0.001, start + 0.14);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(start);
+          osc.stop(start + 0.15);
+        });
+      } catch (e) {}
+    }
+
+    function playClickSound() {
+      if (!soundOn) return;
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return;
+        audioCtx = audioCtx || new AC();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(520, now);
+        osc.frequency.exponentialRampToValueAtTime(340, now + 0.055);
+        gain.gain.setValueAtTime(0, now);
+        gain.gain.linearRampToValueAtTime(0.07, now + 0.008);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.065);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(now);
+        osc.stop(now + 0.07);
+      } catch (e) {}
+    }
+
+    function playSubmitChime() {
+      if (!soundOn) return;
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return;
+        audioCtx = audioCtx || new AC();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const now = audioCtx.currentTime;
+        [440, 554.37, 659.25, 880].forEach((hz, idx) => {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          const start = now + idx * 0.08;
+          osc.type = 'sine';
+          osc.frequency.value = hz;
+          gain.gain.setValueAtTime(0, start);
+          gain.gain.linearRampToValueAtTime(0.075, start + 0.015);
+          gain.gain.exponentialRampToValueAtTime(0.001, start + 0.22);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(start);
+          osc.stop(start + 0.24);
+        });
+      } catch (e) {}
+    }
+
+    // =========================================================================
+    // 4. TIMER
+    // =========================================================================
+    function finalizeStudentSubmission(auto = false) {
+      const name = $('studentName').value.trim() || (auto ? 'Student (Auto-submitted)' : '');
+      const spentSec = TOTAL_SECONDS - timeLeft;
+      const grade = computeGrade(modeState.student.answers);
+      modeState.student.submitted = true;
+      modeState.student.submission = {
+        name,
+        className: $('studentClass').value.trim(),
+        time: new Date().toLocaleString('en-GB'),
+        timeSpent: formatTime(spentSec),
+        answers: new Map(modeState.student.answers),
+        ...grade
+      };
+      showDashboard = true;
+      wrongReviewMode = false;
+      playSubmitChime();
+      renderApp();
+    }
+
+    function startTimer() {
+      clearInterval(timerInterval);
+      timerInterval = setInterval(() => {
+        if (!timerRunning || mode !== 'student' || modeState.student.submitted) return;
+        if (timeLeft > 0) {
+          timeLeft--;
+          $('timerDisplay').textContent = formatTime(timeLeft);
+          $('timerBox').classList.toggle('warning', timeLeft <= 300);
+        } else {
+          timerRunning = false;
+          showToast('Time is up (45:00)! Your test has been auto-submitted.');
+          finalizeStudentSubmission(true);
+        }
+      }, 1000);
+    }
+
+    // =========================================================================
+    // 5. WRONG-ONLY LIST & GRADING
+    // =========================================================================
+    function getWrongIndices() {
+      const list = [];
+      const st = modeState[mode];
+      if (mode === 'teacher') {
+        QUESTIONS.forEach((q, idx) => {
+          if (st.answers.has(idx) && st.answers.get(idx) !== q.ans) list.push(idx);
+        });
+      } else if (st.submitted) {
+        QUESTIONS.forEach((q, idx) => {
+          if (!st.answers.has(idx) || st.answers.get(idx) !== q.ans) list.push(idx);
+        });
+      }
+      return list;
+    }
+
+    function computeGrade(ansMap) {
+      let correct = 0, wrong = 0, skipped = 0;
+      const bySection = SECTIONS.map(sec => ({
+        ...sec, total: 0, correct: 0, wrong: 0, skipped: 0
+      }));
+      const secMap = Object.fromEntries(bySection.map(s => [s.key, s]));
+
+      QUESTIONS.forEach((q, idx) => {
+        const s = secMap[q.sec];
+        s.total++;
+        if (!ansMap.has(idx)) {
+          skipped++;
+          s.skipped++;
+        } else if (ansMap.get(idx) === q.ans) {
+          correct++;
+          s.correct++;
+        } else {
+          wrong++;
+          s.wrong++;
+        }
+      });
+
+      const score10 = ((correct / QUESTIONS.length) * 10).toFixed(2);
+      return { correct, wrong, skipped, score10, bySection };
+    }
+
+    // =========================================================================
+    // 6. HIGHLIGHTER & VOCAB NOTEBOOK
+    // =========================================================================
+    function loadVocab() {
+      try {
+        const raw = localStorage.getItem(VOCAB_STORAGE_KEY);
+        return raw ? JSON.parse(raw) : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveVocabStore() {
+      try {
+        localStorage.setItem(VOCAB_STORAGE_KEY, JSON.stringify(vocabList));
+      } catch (e) {}
+      $('vocabCountBadge').textContent = vocabList.length;
+    }
+
+    function saveCurrentPassageHtml() {
+      const q = QUESTIONS[currentIdx];
+      if (!q || !q.pid) return;
+      const clone = $('passageBody').cloneNode(true);
+      clone.querySelectorAll('.active-blank').forEach(el => el.classList.remove('active-blank'));
+      passageHtmlCache[q.pid] = clone.innerHTML;
+    }
+
+    function setHlMode(active) {
+      hlMode = active;
+      if (active) eraserMode = false;
+      updateHlToolbarUI();
+    }
+
+    function setEraserMode(active) {
+      eraserMode = active;
+      if (active) hlMode = false;
+      updateHlToolbarUI();
+    }
+
+    function updateHlToolbarUI() {
+      $('hlToggleBtn').classList.toggle('active', hlMode);
+      $('eraserBtn').classList.toggle('active', eraserMode);
+      document.body.classList.toggle('hl-mode', hlMode);
+      document.body.classList.toggle('eraser-mode', eraserMode);
+      document.querySelectorAll('.hl-swatch').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.color === hlColor);
+      });
+    }
+
+    function applyHighlightToSelection() {
+      if (!hlMode) return;
+      const sel = window.getSelection();
+      if (!sel || sel.isCollapsed) return;
+      const text = sel.toString().trim();
+      if (!text) return;
+
+      const range = sel.getRangeAt(0);
+      const container = range.commonAncestorContainer;
+      const hostEl = container.nodeType === 1 ? container : container.parentElement;
+      const inPassage = $('passageBody').contains(hostEl);
+      const inQuestion = $('questionText').contains(hostEl);
+      if (!inPassage && !inQuestion) return;
+
+      try {
+        const span = document.createElement('span');
+        span.className = 'user-hl';
+        span.style.backgroundColor = hlColor;
+        const fragment = range.extractContents();
+        span.appendChild(fragment);
+        range.insertNode(span);
+        sel.removeAllRanges();
+        if (inPassage) saveCurrentPassageHtml();
+      } catch (e) {}
+    }
+
+    function unwrapHighlightSpan(span) {
+      const parent = span.parentNode;
+      if (!parent) return;
+      while (span.firstChild) parent.insertBefore(span.firstChild, span);
+      parent.removeChild(span);
+      parent.normalize();
+      saveCurrentPassageHtml();
+    }
+
+    function renderVocabModal() {
+      const container = $('vocabListContainer');
+      container.innerHTML = '';
+      if (!vocabList.length) {
+        container.innerHTML = `<div style="text-align:center; padding:22px; color:var(--ink-muted);">No vocabulary saved yet. Highlight any word or phrase and click the bookmark icon in the vertical toolbar.</div>`;
+        return;
+      }
+
+      vocabList.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'vocab-item';
+        card.innerHTML = `
+          <div class="vocab-item-top">
+            <span class="vocab-word"></span>
+            <div style="display:flex; align-items:center; gap:6px;">
+              <span class="vocab-meta">Q${item.qNum}</span>
+              <button type="button" class="del-vocab-btn" style="padding:3px 8px; font-size:12px; color:var(--bad);">Delete</button>
+            </div>
+          </div>
+          ${item.context ? `<div class="vocab-context"></div>` : ''}
+          <input type="text" class="vocab-note-input" placeholder="Add Vietnamese meaning or example..." />
+        `;
+        card.querySelector('.vocab-word').textContent = item.word;
+        if (item.context) card.querySelector('.vocab-context').textContent = `"${item.context}"`;
+        const input = card.querySelector('.vocab-note-input');
+        input.value = item.note || '';
+        input.oninput = () => {
+          item.note = input.value;
+          saveVocabStore();
+        };
+        card.querySelector('.del-vocab-btn').onclick = () => {
+          vocabList = vocabList.filter(v => v.id !== item.id);
+          saveVocabStore();
+          renderVocabModal();
+        };
+        container.appendChild(card);
+      });
+    }
+
+    function openVocabModal(prefillWord = '', context = '') {
+      $('vocabWordInput').value = prefillWord;
+      $('vocabWordInput').dataset.context = context;
+      $('vocabMeaningInput').value = '';
+      renderVocabModal();
+      $('vocabModal').classList.remove('hidden');
+      if (prefillWord) $('vocabMeaningInput').focus();
+      else $('vocabWordInput').focus();
+    }
+
+    // =========================================================================
+    // 7. RENDER UI (STATUS BAR, QUESTION, RESULTS DASHBOARD)
+    // =========================================================================
+    function initStaticUI() {
+      // Section tabs
+      const tabBar = $('sectionTabs');
+      SECTIONS.forEach(sec => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = sec.label;
+        btn.dataset.sec = sec.key;
+        btn.onclick = () => {
+          wrongReviewMode = false;
+          showDashboard = false;
+          const idx = QUESTIONS.findIndex(q => q.sec === sec.key);
+          if (idx !== -1) goToQuestion(idx);
+        };
+        tabBar.appendChild(btn);
+      });
+
+      // 1-40 Pills
+      const grid = $('qPillsGrid');
+      QUESTIONS.forEach((q, idx) => {
+        const pill = document.createElement('button');
+        pill.type = 'button';
+        pill.className = 'q-pill';
+        pill.textContent = q.id;
+        pill.dataset.idx = idx;
+        pill.onclick = () => {
+          showDashboard = false;
+          goToQuestion(idx);
+        };
+        grid.appendChild(pill);
+      });
+
+      saveVocabStore();
+      updateHlToolbarUI();
+    }
+
+    function renderStatusBar() {
+      const st = modeState[mode];
+      const graded = mode === 'teacher' || st.submitted;
+      let correct = 0, wrong = 0, answered = 0, skipped = 0;
+
+      document.querySelectorAll('#qPillsGrid .q-pill').forEach((pill, idx) => {
+        const q = QUESTIONS[idx];
+        const hasAns = st.answers.has(idx);
+        const picked = st.answers.get(idx);
+
+        pill.classList.remove('answered', 'correct', 'wrong', 'current');
+        if (!showDashboard && idx === currentIdx) pill.classList.add('current');
+
+        if (graded) {
+          if (!hasAns) {
+            skipped++;
+          } else if (picked === q.ans) {
+            pill.classList.add('correct');
+            correct++;
+          } else {
+            pill.classList.add('wrong');
+            wrong++;
+          }
+        } else {
+          if (hasAns) {
+            pill.classList.add('answered');
+            answered++;
+          } else {
+            skipped++;
+          }
+        }
+      });
+
+      // Legend strip
+      const legend = $('legendStrip');
+      if (graded) {
+        legend.innerHTML = `
+          <span class="legend-item"><span class="dot correct"></span> Correct: <strong>${correct}</strong></span>
+          <span class="legend-item"><span class="dot wrong"></span> Wrong: <strong>${wrong}</strong></span>
+          <span class="legend-item"><span class="dot skipped"></span> Skipped: <strong>${skipped}</strong></span>
+        `;
+      } else {
+        legend.innerHTML = `
+          <span class="legend-item"><span class="dot answered"></span> Answered: <strong>${answered} / 40</strong></span>
+          <span class="legend-item"><span class="dot skipped"></span> Unanswered: <strong>${skipped}</strong></span>
+        `;
+      }
+
+      // Review Wrong button
+      const wrongList = getWrongIndices();
+      const rwBtn = $('reviewWrongBtn');
+      if (wrongList.length > 0 && graded) {
+        rwBtn.classList.remove('hidden');
+        rwBtn.textContent = `Review Wrong (${wrongList.length})`;
+      } else {
+        rwBtn.classList.add('hidden');
+      }
+
+      // Wrong Review Banner
+      const banner = $('wrongBanner');
+      if (wrongReviewMode && wrongList.length > 0 && !showDashboard) {
+        const posInWrong = wrongList.indexOf(currentIdx);
+        $('wrongBannerText').textContent = `Wrong Review: ${posInWrong >= 0 ? posInWrong + 1 : 1} / ${wrongList.length}`;
+        banner.classList.remove('hidden');
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    function renderResultsDashboard() {
+      const sub = modeState.student.submission;
+      if (!sub) return;
+
+      $('resTimeSpent').textContent = sub.timeSpent;
+      $('resScoreLine').textContent = `${sub.correct}/40 correct · ${sub.score10} / 10.00`;
+      $('donutScore').textContent = `${sub.correct}/40`;
+      $('donutScale').textContent = `${sub.score10} / 10`;
+
+      // SVG Donut ring (r=54 -> C = 339.292)
+      const circumference = 2 * Math.PI * 54;
+      const pct = sub.correct / QUESTIONS.length;
+      $('donutProgress').style.strokeDashoffset = (circumference * (1 - pct)).toFixed(2);
+
+      $('statCorrect').textContent = sub.correct;
+      $('statWrong').textContent = sub.wrong;
+      $('statSkipped').textContent = sub.skipped;
+
+      const wrongCount = sub.wrong + sub.skipped;
+      const rwBtn = $('dashReviewWrongBtn');
+      rwBtn.textContent = `Review Wrong (${wrongCount})`;
+      rwBtn.disabled = wrongCount === 0;
+
+      // Breakdown table
+      const tbody = $('breakdownBody');
+      tbody.innerHTML = '';
+      sub.bySection.forEach(s => {
+        const acc = s.total ? Math.round((s.correct / s.total) * 100) + '%' : '0%';
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td><strong>${s.full}</strong></td>
+          <td class="num">${s.total}</td>
+          <td class="num" style="color:var(--good);">${s.correct}</td>
+          <td class="num" style="color:var(--bad);">${s.wrong}</td>
+          <td class="num" style="color:var(--ink-muted);">${s.skipped}</td>
+          <td class="num">${acc}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function renderApp() {
+      const isStudent = mode === 'student';
+      const isSubmitted = modeState.student.submitted;
+
+      // Mode switcher & top controls
+      $('modeStudentBtn').classList.toggle('active', isStudent);
+      $('modeTeacherBtn').classList.toggle('active', !isStudent);
+      $('studentInputs').classList.toggle('hidden', !isStudent);
+      $('timerBox').classList.toggle('hidden', !isStudent);
+      $('soundBtn').hidden = false;
+      $('teacherPdfBtn').hidden = isStudent;
+      $('revealBtn').hidden = isStudent;
+
+      $('studentName').disabled = isStudent && isSubmitted;
+      $('studentClass').disabled = isStudent && isSubmitted;
+
+      $('submitBtn').classList.toggle('hidden', !isStudent || isSubmitted);
+      $('resultsSummaryBtn').classList.toggle('hidden', !isStudent || !isSubmitted);
+      $('exportSubPdfBtn').classList.toggle('hidden', !isStudent || !isSubmitted);
+
+      // Toggle Dashboard vs Study Workspace
+      const showingDash = isStudent && isSubmitted && showDashboard;
+      $('resultsDashboard').classList.toggle('hidden', !showingDash);
+      $('workspace').classList.toggle('hidden', showingDash);
+      $('bottomNav').classList.toggle('hidden', showingDash);
+
+      renderStatusBar();
+
+      if (showingDash) {
+        renderResultsDashboard();
+        return;
+      }
+
+      // Render current question
+      const q = QUESTIONS[currentIdx];
+      const hasPassage = Boolean(q.pid);
+
+      $('qNumBadge').textContent = `Question ${q.id} / ${QUESTIONS.length}`;
+      $('qSectionLabel').textContent = q.sec;
+
+      document.querySelectorAll('#sectionTabs button').forEach(b => {
+        b.classList.toggle('active', b.dataset.sec === q.sec);
+      });
+
+      $('workspace').classList.toggle('split', hasPassage);
+      $('workspace').classList.toggle('single', !hasPassage);
+      $('passagePane').classList.toggle('hidden', !hasPassage);
+
+      if (hasPassage) {
+        $('passageBadge').textContent = PASSAGES[q.pid].title;
+        $('passageBody').innerHTML = passageHtmlCache[q.pid];
+        const activeBlank = $('passageBody').querySelector(`[data-blank="${q.id}"]`);
+        if (activeBlank) {
+          activeBlank.classList.add('active-blank');
+          activeBlank.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+      }
+
+      $('questionText').innerHTML = q.q;
+
+      const arrBox = $('arrangementBox');
+      if (q.items && q.items.length) {
+        arrBox.innerHTML = q.items.map(([lbl, txt]) => `<div class="arrangement-item"><b>${lbl}</b><span>${txt}</span></div>`).join('');
+        arrBox.classList.remove('hidden');
+      } else {
+        arrBox.classList.add('hidden');
+      }
+
+      // Options
+      const optsGrid = $('optionsGrid');
+      optsGrid.innerHTML = '';
+      optsGrid.classList.toggle('single-col', q.opts.some(o => o.length > 42));
+
+      const st = modeState[mode];
+      const picked = st.answers.get(currentIdx);
+      const isRevealed = mode === 'teacher' && st.revealed.has(currentIdx);
+      const isLocked = isStudent && isSubmitted;
+
+      q.opts.forEach((optText, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'opt-btn';
+        btn.disabled = isLocked;
+
+        if (isStudent) {
+          if (picked === idx) btn.classList.add('selected');
+          if (isLocked) {
+            if (idx === q.ans) btn.classList.add('correct');
+            else if (picked === idx && idx !== q.ans) btn.classList.add('wrong');
+          }
+        } else if (isRevealed) {
+          if (idx === q.ans) btn.classList.add('correct');
+          else if (picked === idx && idx !== q.ans) btn.classList.add('wrong');
+        }
+
+        btn.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span>${optText}</span>`;
+        btn.onclick = () => selectOption(idx);
+        optsGrid.appendChild(btn);
+      });
+
+      // Explanation Box
+      const expBox = $('explanationBox');
+      if (isRevealed || isLocked) {
+        $('expTitle').textContent = `✓ Correct Answer: ${LETTERS[q.ans]}. ${q.opts[q.ans]}`;
+        $('expBody').textContent = q.exp;
+        expBox.classList.remove('hidden');
+      } else {
+        expBox.classList.add('hidden');
+      }
+
+      // Prev / Next state
+      if (wrongReviewMode) {
+        const wl = getWrongIndices();
+        const pos = wl.indexOf(currentIdx);
+        $('prevBtn').disabled = pos <= 0;
+        $('nextBtn').disabled = pos === -1 || pos >= wl.length - 1;
+      } else {
+        $('prevBtn').disabled = currentIdx === 0;
+        $('nextBtn').disabled = currentIdx === QUESTIONS.length - 1;
+      }
+    }
+
+    function selectOption(optIdx) {
+      if (mode === 'student' && modeState.student.submitted) return;
+      const q = QUESTIONS[currentIdx];
+      modeState[mode].answers.set(currentIdx, optIdx);
+      if (mode === 'teacher') {
+        modeState.teacher.revealed.add(currentIdx);
+        playChime(optIdx === q.ans);
+      } else {
+        playClickSound();
+      }
+      renderApp();
+    }
+
+    function goToQuestion(idx) {
+      if (idx < 0 || idx >= QUESTIONS.length) return;
+      saveCurrentPassageHtml();
+      currentIdx = idx;
+      renderApp();
+    }
+
+    function stepNavigation(dir) {
+      if (wrongReviewMode) {
+        const wl = getWrongIndices();
+        const pos = wl.indexOf(currentIdx);
+        const nextPos = pos + dir;
+        if (nextPos >= 0 && nextPos < wl.length) goToQuestion(wl[nextPos]);
+      } else {
+        goToQuestion(currentIdx + dir);
+      }
+    }
+
+    function enterWrongReview() {
+      const wl = getWrongIndices();
+      if (!wl.length) {
+        showToast('No incorrect questions to review!');
+        return;
+      }
+      wrongReviewMode = true;
+      showDashboard = false;
+      goToQuestion(wl[0]);
+    }
+
+    // =========================================================================
+    // 8. PRINT / PDF REPORTS
+    // =========================================================================
+    function buildStudentPrintReport() {
+      const out = $('printArea');
+      const sub = modeState.student.submission;
+      if (!sub) return;
+
+      out.innerHTML = `
+        <div class="pt-header">
+          <div class="pt-title">ENGLISH 11 · GLOBAL SUCCESS — UNIT 1: A LONG AND HEALTHY LIFE (TEST 01 · CODE 1101)</div>
+          <div class="pt-sub"><strong>STUDENT SUBMISSION REPORT</strong></div>
+          <div class="pt-sub">Full name: <strong>${escapeHtml(sub.name)}</strong> · Class: <strong>${escapeHtml(sub.className || '—')}</strong> · Submitted: ${sub.time} · Time spent: ${sub.timeSpent} / 45:00</div>
+        </div>
+        <div class="pt-summary">
+          <strong>TOTAL SCORE: ${sub.correct} / 40 (${sub.score10} / 10.00)</strong>
+          <div style="margin-top:3pt;">Correct: <b>${sub.correct}</b> · Incorrect: <b>${sub.wrong}</b> · Skipped: <b>${sub.skipped}</b></div>
+        </div>
+        <table class="pt-table">
+          <thead><tr><th>Section</th><th>Qs</th><th>Correct</th><th>Wrong</th><th>Skipped</th></tr></thead>
+          <tbody>
+            ${sub.bySection.map(s => `<tr><td>${s.full}</td><td>${s.total}</td><td>${s.correct}</td><td>${s.wrong}</td><td>${s.skipped}</td></tr>`).join('')}
+          </tbody>
+        </table>
+      `;
+
+      let lastSec = '', lastPid = null;
+      QUESTIONS.forEach((q, idx) => {
+        if (q.sec !== lastSec) {
+          lastSec = q.sec;
+          const h = document.createElement('div');
+          h.className = 'pt-section';
+          h.textContent = q.sec;
+          out.appendChild(h);
+        }
+        if (q.pid && q.pid !== lastPid) {
+          lastPid = q.pid;
+          const pDiv = document.createElement('div');
+          pDiv.className = 'pt-passage';
+          pDiv.innerHTML = PASSAGES[q.pid].html;
+          out.appendChild(pDiv);
+        }
+
+        const picked = sub.answers.get(idx);
+        const isSkipped = !sub.answers.has(idx);
+        const isRight = picked === q.ans;
+        const status = isSkipped ? '— Skipped' : (isRight ? '✓ Correct' : '✗ Wrong');
+
+        const qDiv = document.createElement('div');
+        qDiv.className = 'pt-q';
+        qDiv.innerHTML = `
+          <div class="pt-q-head">
+            <span>Q${q.id}. ${q.q}</span>
+            <span style="color:${isRight ? '#216B46' : (isSkipped ? '#666' : '#9B2335')}; white-space:nowrap;">${status}</span>
+          </div>
+        `;
+        if (q.items) {
+          const arr = document.createElement('div');
+          arr.style.margin = '4pt 0';
+          arr.innerHTML = q.items.map(([l, t]) => `<div><b>${l}</b> ${t}</div>`).join('');
+          qDiv.appendChild(arr);
+        }
+        const optsDiv = document.createElement('div');
+        optsDiv.className = 'pt-opts' + (q.opts.some(o => o.length > 42) ? ' long' : '');
+        q.opts.forEach((o, n) => {
+          const d = document.createElement('div');
+          let cls = 'pt-opt';
+          if (n === q.ans) cls += ' right';
+          else if (picked === n && n !== q.ans) cls += ' wrong';
+          d.className = cls;
+          const mark = picked === n ? (isRight ? ' (Selected ✓)' : ' (Selected ✗)') : (n === q.ans ? ' (Correct)' : '');
+          d.innerHTML = `<b>${LETTERS[n]}.</b> ${o}${mark}`;
+          optsDiv.appendChild(d);
+        });
+        qDiv.appendChild(optsDiv);
+        out.appendChild(qDiv);
+      });
+    }
+
+    function buildTeacherPrintReport() {
+      const out = $('printArea');
+      out.innerHTML = `
+        <div class="pt-header">
+          <div class="pt-title">ENGLISH 11 · GLOBAL SUCCESS — UNIT 1: A LONG AND HEALTHY LIFE (TEST 01 · CODE 1101)</div>
+          <div class="pt-sub"><strong>TEACHER ANSWER KEY &amp; DETAILED EXPLANATIONS</strong> · 40 Questions · 45 min</div>
+        </div>
+      `;
+
+      const keyGrid = document.createElement('div');
+      keyGrid.className = 'pt-key-grid';
+      QUESTIONS.forEach(q => {
+        const cell = document.createElement('div');
+        cell.innerHTML = `<b>${q.id}.</b> ${LETTERS[q.ans]}`;
+        keyGrid.appendChild(cell);
+      });
+      out.appendChild(keyGrid);
+
+      let lastSec = '', lastPid = null;
+      QUESTIONS.forEach(q => {
+        if (q.sec !== lastSec) {
+          lastSec = q.sec;
+          const h = document.createElement('div');
+          h.className = 'pt-section';
+          h.textContent = q.sec;
+          out.appendChild(h);
+        }
+        if (q.pid && q.pid !== lastPid) {
+          lastPid = q.pid;
+          const pDiv = document.createElement('div');
+          pDiv.className = 'pt-passage';
+          pDiv.innerHTML = PASSAGES[q.pid].html;
+          out.appendChild(pDiv);
+        }
+
+        const qDiv = document.createElement('div');
+        qDiv.className = 'pt-q';
+        qDiv.innerHTML = `<div class="pt-q-head"><span>Q${q.id}. ${q.q}</span></div>`;
+        if (q.items) {
+          const arr = document.createElement('div');
+          arr.style.margin = '4pt 0';
+          arr.innerHTML = q.items.map(([l, t]) => `<div><b>${l}</b> ${t}</div>`).join('');
+          qDiv.appendChild(arr);
+        }
+        const optsDiv = document.createElement('div');
+        optsDiv.className = 'pt-opts' + (q.opts.some(o => o.length > 42) ? ' long' : '');
+        q.opts.forEach((o, n) => {
+          const d = document.createElement('div');
+          d.className = 'pt-opt' + (n === q.ans ? ' right' : '');
+          d.innerHTML = `<b>${LETTERS[n]}.</b> ${o}`;
+          optsDiv.appendChild(d);
+        });
+        qDiv.appendChild(optsDiv);
+
+        const exp = document.createElement('div');
+        exp.className = 'pt-exp';
+        exp.innerHTML = `<b>Answer ${LETTERS[q.ans]}:</b> ${q.exp}`;
+        qDiv.appendChild(exp);
+        out.appendChild(qDiv);
+      });
+    }
+
+    // =========================================================================
+    // 9. EVENT LISTENERS
+    // =========================================================================
+    $('modeStudentBtn').onclick = () => {
+      if (mode === 'student') return;
+      saveCurrentPassageHtml();
+      mode = 'student';
+      wrongReviewMode = false;
+      renderApp();
+      showToast('Switched to Student Test mode');
+    };
+
+    $('modeTeacherBtn').onclick = () => {
+      if (mode === 'teacher') return;
+      saveCurrentPassageHtml();
+      mode = 'teacher';
+      wrongReviewMode = false;
+      showDashboard = false;
+      renderApp();
+      showToast('Switched to Teacher Mode');
+    };
+
+    $('prevBtn').onclick = () => stepNavigation(-1);
+    $('nextBtn').onclick = () => stepNavigation(1);
+    $('revealBtn').onclick = () => {
+      if (mode !== 'teacher') return;
+      modeState.teacher.revealed.add(currentIdx);
+      renderApp();
+    };
+
+    $('timerToggle').onclick = () => {
+      timerRunning = !timerRunning;
+      $('timerToggle').textContent = timerRunning ? '⏸' : '▶';
+    };
+
+    $('soundBtn').onclick = () => {
+      soundOn = !soundOn;
+      $('soundBtn').textContent = soundOn ? '🔊 Sound ON' : '🔇 Sound OFF';
+    };
+
+    $('fullBtn').onclick = async () => {
+      try {
+        if (document.fullscreenElement) await document.exitFullscreen();
+        else await document.documentElement.requestFullscreen();
+      } catch (e) {}
+    };
+
+    // Student Submit
+    $('submitBtn').onclick = () => {
+      const name = $('studentName').value.trim();
+      if (!name) {
+        openDialog({
+          title: 'Missing Full Name',
+          bodyHtml: '<p>Please enter your <strong>Full name</strong> before submitting the test.</p>',
+          buttons: [{ label: 'OK', cls: 'btn-coffee', onClick: () => $('studentName').focus() }]
+        });
+        return;
+      }
+
+      const answeredCount = modeState.student.answers.size;
+      openDialog({
+        title: 'Submit Test?',
+        bodyHtml: `<p>You have answered <strong>${answeredCount} / ${QUESTIONS.length}</strong> questions.</p><p>Once submitted, your answers will be locked, the timer will stop, and your Results Dashboard will appear.</p>`,
+        buttons: [
+          { label: 'Keep Working' },
+          {
+            label: 'Submit & Grade',
+            cls: 'btn-coffee',
+            onClick: () => finalizeStudentSubmission(false)
+          }
+        ]
+      });
+    };
+
+    $('resultsSummaryBtn').onclick = () => {
+      showDashboard = true;
+      wrongReviewMode = false;
+      renderApp();
+    };
+
+    $('reviewWrongBtn').onclick = enterWrongReview;
+    $('dashReviewWrongBtn').onclick = enterWrongReview;
+
+    $('dashReviewAllBtn').onclick = () => {
+      showDashboard = false;
+      wrongReviewMode = false;
+      goToQuestion(0);
+    };
+
+    $('exitWrongBtn').onclick = () => {
+      wrongReviewMode = false;
+      renderApp();
+    };
+
+    function triggerStudentPdf() {
+      printIntent = 'student';
+      buildStudentPrintReport();
+      window.print();
+    }
+
+    $('exportSubPdfBtn').onclick = triggerStudentPdf;
+    $('dashExportPdfBtn').onclick = triggerStudentPdf;
+
+    $('teacherPdfBtn').onclick = () => {
+      printIntent = 'teacher';
+      buildTeacherPrintReport();
+      window.print();
+    };
+
+    window.addEventListener('beforeprint', () => {
+      if (printIntent === 'teacher' || (!printIntent && mode === 'teacher')) {
+        buildTeacherPrintReport();
+      } else {
+        buildStudentPrintReport();
+      }
+    });
+    window.addEventListener('afterprint', () => { printIntent = null; });
+
+    // Reset All
+    function handleResetAll() {
+      openDialog({
+        title: 'Reset All Answers?',
+        bodyHtml: `<p>This will clear all answers in <strong>${mode === 'student' ? 'Student Test' : 'Teacher Mode'}</strong> and restart from Question 1.</p>`,
+        buttons: [
+          { label: 'Cancel' },
+          {
+            label: 'Reset All',
+            cls: 'btn-burgundy',
+            onClick: () => {
+              if (mode === 'student') {
+                modeState.student.answers.clear();
+                modeState.student.submitted = false;
+                modeState.student.submission = null;
+                showDashboard = false;
+                timeLeft = TOTAL_SECONDS;
+                timerRunning = true;
+                $('timerDisplay').textContent = formatTime(timeLeft);
+                $('timerBox').classList.remove('warning');
+              } else {
+                modeState.teacher.answers.clear();
+                modeState.teacher.revealed.clear();
+              }
+              wrongReviewMode = false;
+              goToQuestion(0);
+              showToast('Test has been reset.');
+            }
+          }
+        ]
+      });
+    }
+
+    $('resetAllBtn').onclick = handleResetAll;
+    $('dashResetBtn').onclick = handleResetAll;
+
+    // Highlighter Toolbar
+    $('hlToggleBtn').onclick = () => setHlMode(!hlMode);
+    document.querySelectorAll('.hl-swatch').forEach(btn => {
+      btn.onclick = () => {
+        hlColor = btn.dataset.color;
+        setHlMode(true);
+      };
+    });
+
+    $('eraserBtn').onclick = () => setEraserMode(!eraserMode);
+    $('eraserBtn').ondblclick = () => {
+      const q = QUESTIONS[currentIdx];
+      if (!q.pid) return;
+      passageHtmlCache[q.pid] = PASSAGES[q.pid].html;
+      renderApp();
+      showToast('Cleared all highlights in this passage.');
+    };
+
+    document.addEventListener('mouseup', () => {
+      if (hlMode) applyHighlightToSelection();
+    });
+
+    document.addEventListener('click', e => {
+      const hlSpan = e.target.closest('.user-hl');
+      if (hlSpan && eraserMode) unwrapHighlightSpan(hlSpan);
+    });
+
+    // Save Vocab Button inside Vertical Highlight Bar
+    $('vocabPillBtn').onclick = () => {
+      const sel = window.getSelection();
+      const selectedText = sel ? sel.toString().trim() : '';
+      let context = '';
+      if (selectedText && sel.anchorNode && sel.anchorNode.parentElement) {
+        context = sel.anchorNode.parentElement.textContent.trim().slice(0, 140);
+        sel.removeAllRanges();
+      }
+      openVocabModal(selectedText, context);
+    };
+
+    $('openVocabBtn').onclick = () => openVocabModal('', '');
+    $('vocabCloseBtn').onclick = () => $('vocabModal').classList.add('hidden');
+    $('dialogClose').onclick = closeDialog;
+
+    $('saveVocabEntryBtn').onclick = () => {
+      const word = $('vocabWordInput').value.trim();
+      const note = $('vocabMeaningInput').value.trim();
+      const context = $('vocabWordInput').dataset.context || '';
+      if (!word) return showToast('Please enter a word or phrase.');
+      vocabList.unshift({
+        id: Date.now() + Math.random(),
+        word,
+        note,
+        qNum: QUESTIONS[currentIdx].id,
+        context
+      });
+      saveVocabStore();
+      $('vocabWordInput').value = '';
+      $('vocabMeaningInput').value = '';
+      $('vocabWordInput').dataset.context = '';
+      renderVocabModal();
+      showToast(`Saved "${word}" to Vocab Notebook.`);
+    };
+
+    $('copyVocabBtn').onclick = () => {
+      if (!vocabList.length) return showToast('No vocabulary to copy.');
+      const text = vocabList.map((v, i) => `${i + 1}. ${v.word}${v.note ? ' — ' + v.note : ''} (Q${v.qNum})`).join('\n');
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('Copied vocabulary list to clipboard.');
+      } catch (e) {}
+      document.body.removeChild(ta);
+    };
+
+    function downloadFile(filename, content, mime) {
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    $('exportVocabTxtBtn').onclick = () => {
+      if (!vocabList.length) return showToast('No vocabulary to export.');
+      const txt = vocabList.map((v, i) => `${i + 1}. ${v.word}${v.note ? ' : ' + v.note : ''} [Q${v.qNum}]`).join('\n');
+      downloadFile('Unit1_Vocab_1101.txt', txt, 'text/plain;charset=utf-8');
+    };
+
+    $('exportVocabCsvBtn').onclick = () => {
+      if (!vocabList.length) return showToast('No vocabulary to export.');
+      const rows = [['Word', 'Meaning/Note', 'Question', 'Context']];
+      vocabList.forEach(v => rows.push([v.word, v.note || '', `Q${v.qNum}`, v.context || '']));
+      const csv = '\uFEFF' + rows.map(r => r.map(c => `"${String(c).replace(/"/g, '""')}"`).join(',')).join('\n');
+      downloadFile('Unit1_Vocab_1101.csv', csv, 'text/csv;charset=utf-8');
+    };
+
+    $('clearVocabBtn').onclick = () => {
+      if (!vocabList.length) return;
+      openDialog({
+        title: 'Clear All Vocabulary?',
+        bodyHtml: '<p>Are you sure you want to delete all saved words?</p>',
+        buttons: [
+          { label: 'Cancel' },
+          {
+            label: 'Clear All',
+            cls: 'btn-burgundy',
+            onClick: () => {
+              vocabList = [];
+              saveVocabStore();
+              renderVocabModal();
+              showToast('Vocab Notebook cleared.');
+            }
+          }
+        ]
+      });
+    };
+
+    // Keyboard Shortcuts
+    document.addEventListener('keydown', e => {
+      if (e.target.matches('input, textarea, select')) return;
+      if (!$('dialogModal').classList.contains('hidden') || !$('vocabModal').classList.contains('hidden')) {
+        if (e.key === 'Escape') {
+          closeDialog();
+          $('vocabModal').classList.add('hidden');
+        }
+        return;
+      }
+
+      if (showDashboard) return;
+
+      if (e.key === 'ArrowLeft') stepNavigation(-1);
+      else if (e.key === 'ArrowRight') stepNavigation(1);
+      else if (e.key === ' ' && mode === 'teacher') {
+        e.preventDefault();
+        modeState.teacher.revealed.add(currentIdx);
+        renderApp();
+      } else if (/^[a-d]$/i.test(e.key)) {
+        const idx = LETTERS.indexOf(e.key.toUpperCase());
+        if (idx >= 0 && idx < QUESTIONS[currentIdx].opts.length) selectOption(idx);
+      } else if (e.key.toLowerCase() === 'v') {
+        openVocabModal('', '');
+      } else if (e.key.toLowerCase() === 'h') {
+        setHlMode(!hlMode);
+      }
+    });
+
+    // =========================================================================
+    // 10. INITIALIZE
+    // =========================================================================
+    // 9B. DRAGGABLE SPLIT-PANE RESIZER
+    // =========================================================================
+    function initSplitResizer() {
+      const workspace = $('workspace');
+      const resizer = $('splitResizer');
+      const badge = $('resizerBadge');
+      if (!workspace || !resizer || !badge) return;
+
+      let badgeTimer = null;
+      let isDragging = false;
+      let currentLeftPct = 50;
+
+      function applySplitRatio(leftPct, showBadge = false) {
+        const clamped = Math.min(74, Math.max(26, leftPct));
+        currentLeftPct = clamped;
+        const rightPct = 100 - clamped;
+        workspace.style.setProperty('--left-ratio', `${clamped.toFixed(2)}fr`);
+        workspace.style.setProperty('--right-ratio', `${rightPct.toFixed(2)}fr`);
+        badge.textContent = `${Math.round(clamped)}% · ${Math.round(rightPct)}%`;
+        try {
+          sessionStorage.setItem(SPLIT_STORAGE_KEY, String(clamped.toFixed(2)));
+        } catch (e) {}
+        if (showBadge) {
+          badge.classList.add('visible');
+          clearTimeout(badgeTimer);
+          if (!isDragging) {
+            badgeTimer = setTimeout(() => badge.classList.remove('visible'), 900);
+          }
+        }
+      }
+
+      // Restore persisted ratio if available
+      try {
+        const saved = parseFloat(sessionStorage.getItem(SPLIT_STORAGE_KEY));
+        if (!Number.isNaN(saved) && saved >= 26 && saved <= 74) {
+          applySplitRatio(saved, false);
+        }
+      } catch (e) {}
+
+      resizer.addEventListener('pointerdown', e => {
+        if (e.button !== 0 && e.pointerType === 'mouse') return;
+        isDragging = true;
+        resizer.classList.add('dragging');
+        document.body.classList.add('resizing-split');
+        resizer.setPointerCapture(e.pointerId);
+        badge.classList.add('visible');
+        clearTimeout(badgeTimer);
+        e.preventDefault();
+      });
+
+      resizer.addEventListener('pointermove', e => {
+        if (!isDragging) return;
+        const rect = workspace.getBoundingClientRect();
+        // Fixed middle tracks: 14px resizer + 48px toolbar + 3 * 8px gaps = 86px
+        const fixedMiddle = 14 + 48 + 24;
+        const usableWidth = rect.width - fixedMiddle;
+        if (usableWidth <= 0) return;
+        const offsetX = e.clientX - rect.left;
+        const leftPct = (offsetX / usableWidth) * 100;
+        applySplitRatio(leftPct, true);
+      });
+
+      function stopDrag(e) {
+        if (!isDragging) return;
+        isDragging = false;
+        resizer.classList.remove('dragging');
+        document.body.classList.remove('resizing-split');
+        try {
+          resizer.releasePointerCapture(e.pointerId);
+        } catch (err) {}
+        clearTimeout(badgeTimer);
+        badgeTimer = setTimeout(() => badge.classList.remove('visible'), 700);
+      }
+
+      resizer.addEventListener('pointerup', stopDrag);
+      resizer.addEventListener('pointercancel', stopDrag);
+
+      resizer.addEventListener('dblclick', () => {
+        applySplitRatio(50, true);
+        showToast('Split panes reset to 50% · 50%.');
+      });
+    }
+
+    // =========================================================================
+    // 10. INITIALIZE
+    // =========================================================================
+    initStaticUI();
+    initSplitResizer();
+    renderApp();
+    startTimer();
+  </script>
+</body>
+</html>
